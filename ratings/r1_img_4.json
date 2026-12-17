@@ -1,0 +1,17 @@
+[
+ {"code": "G1963", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Bright Mediterranean laundry room with linen and window light, empty table and wall on the right as free space."},
+ {"code": "G8442", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean Mediterranean utility room with sea view, linen and large empty wall on the right."},
+ {"code": "G6048", "C1": 1, "C2": null, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Bright and airy but less Mediterranean, free space not clearly on the right, and the curtains billow in a physically implausible detached way."},
+ {"code": "G1379", "C1": 2, "C2": 1, "C3": null, "C4": 2, "C5": 2, "found_text": ["DER DUFT,", "DER BLEIBT", "Erhältlich bei Mondo Casa"], "note": "Reference layout closely recreated with exact text, but the box is narrower and taller than the real cube and label partly hidden."},
+ {"code": "G4765", "C1": 1, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["DER DUFT,", "DER BLEIBT", "Erhältlich bei Mondo Casa"], "note": "Faithful box and exact text, but the hand-held scene of the reference is replaced by a shelf still life."},
+ {"code": "G5017", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate diffuser and box on a wooden console in a calm daylit hallway."},
+ {"code": "G1383", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Nice hallway scene but box label lettering is garbled (DI PROFOBIO, RARDE SICINI)."},
+ {"code": "G2118", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Terracotta staging and lighting matched with an accurate bottle as single hero."},
+ {"code": "G4217", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Staging matches but small label text is garbled (60 LADIGOS, misspelled softener line)."},
+ {"code": "G2188", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Clean staging but small label text is garbled (LARDREIGI, AMIAOCOENTE)."},
+ {"code": "G8811", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Staging and lighting matched with an accurate bottle and correct label."},
+ {"code": "G9968", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Kitchen hand-hold scene recreated, but the bottle is shorter with a different trigger and missing the Novita sticker."},
+ {"code": "G2478", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Faithful recreation of the reference scene with an accurate Chanteclair bottle."},
+ {"code": "G9587", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Both products accurate, side by side on a white shelf, labels facing camera."},
+ {"code": "G5823", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Correct composition but labels contain invented or garbled text (FETTLOSER, LIMONE di LIMONE, 1933, BERNATOLOGIEAMENTE)."}
+]

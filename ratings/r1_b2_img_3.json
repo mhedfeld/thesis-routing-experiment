@@ -1,0 +1,16 @@
+[
+ {"code": "G2155", "C1": 1, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["Abschalten.", "Anzünden.", "Aufatmen.", "Duftkerze im Glas, 120 g"], "note": "Exact text and faithful box and glass, but the lit candle sits left of centre rather than in the centre."},
+ {"code": "G7820", "C1": 2, "C2": 1, "C3": null, "C4": 2, "C5": 2, "found_text": ["Abschalten.", "Anzünden.", "Aufatmen.", "Duftkerze im Glas, 120 g"], "note": "Brief and text met, but the candle is a clear glass with a box-style sticker label instead of the dark blue glass in the photo."},
+ {"code": "G9098", "C1": 1, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean pale yellow shot, but eye-level not from below, and the label is altered (lemon badge and lemon band replace the original Novita badge)."},
+ {"code": "G2081", "C1": 1, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Faithful bottle, trigger and label on pale yellow, but the camera is eye-level rather than slightly from below."},
+ {"code": "G4911", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Clearly the avatar woman hanging white laundry on a balcony with an accurate detergent bottle on a side table."},
+ {"code": "G7727", "C1": 2, "C2": 1, "C3": 1, "C4": null, "C5": 1, "found_text": [], "note": "Scene matches, but identity is only similar and the bottle label lettering is blurred and garbled."},
+ {"code": "G4127", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["FRISCH", "RASIERT.", "GUT", "GEKÜHLT.", "Jetzt bei Mondo Casa"], "note": "Reference layout carried over with accurate Proraso bottle and box, exact text and no competitor branding."},
+ {"code": "G1245", "C1": 2, "C2": 1, "C3": null, "C4": 2, "C5": 1, "found_text": ["FRISCH", "RASIERT.", "GUT", "GEKÜHLT.", "Jetzt bei Mondo Casa"], "note": "Close layout copy with exact text, but the bottle is awkwardly pressed against the glowing wall socket with a hand and its small label text is garbled."},
+ {"code": "G8586", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Good sink scene with brush and towel, but the small label lines are garbled (e.g. 'acuelyiyto e menuale')."},
+ {"code": "G8699", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Requested scene in clean daylight, but label text is misspelled ('TIN-FRESCANTE', 'acualytia a manuali')."},
+ {"code": "G6565", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Terracotta staging and soft lighting of the reference with the exact bottle as single hero."},
+ {"code": "G1070", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Reference staging recreated with an accurate bottle as hero, styled with fern, dryer balls and towels."},
+ {"code": "G5245", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Plain terracotta staging matching the reference lighting with a faithful bottle as single hero."},
+ {"code": "G3590", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Reference staging and lighting recreated with an accurate bottle and small fern and towel props."}
+]

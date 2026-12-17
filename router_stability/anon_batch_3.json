@@ -1,0 +1,129 @@
+[
+ {
+  "id": "I14",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "V06",
+  "medium": "video",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 5,
+  "request": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I06",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)"
+  ]
+ },
+ {
+  "id": "I19",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I11",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I20",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I43",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo holding the fabric softener bottle with both hands in a laundry room, looking at the camera. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I26",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The after shave bottle on a white bathroom sink next to a shaving brush and a folded towel, clean daylight. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "I25",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I16",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "V03",
+  "medium": "video",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ }
+]

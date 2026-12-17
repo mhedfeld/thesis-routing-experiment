@@ -1,0 +1,1 @@
+{"code": "G2634", "generation_id": "mcp_gen_01a24c7a-b73a-7644-b225-a238c009394d", "status": "failed", "resolved_model": "seedance", "credits": 570, "seconds": 131, "file": null, "error": {"code": "safety", "message": "The provider rejected this clip. Try removing sensitive reference photos, simplifying the prompt, or picking a different scene."}}

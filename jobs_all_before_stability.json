@@ -1,0 +1,3625 @@
+[
+ {
+  "code": "G8038",
+  "task": "I18",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The diffuser seen from a three-quarter angle on a wooden tray, packaging design unchanged, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp1-G8038",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9445",
+  "task": "I13",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+   "idempotency_key": "thesis-exp1-G9445"
+  }
+ },
+ {
+  "code": "G3481",
+  "task": "I22",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G3481",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G6340",
+  "task": "V02",
+  "medium": "video",
+  "model": "seedance",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "A hand picks up the spray bottle from a kitchen counter and turns it so the label faces the camera. The bottle must stay exactly as in its photo.",
+   "idempotency_key": "thesis-exp1-G6340",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G7366",
+  "task": "I10",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G7366",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2705",
+  "task": "I19",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+   "idempotency_key": "thesis-exp1-G2705",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1099124149676311"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3706",
+  "task": "I08",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Story ad for the detergent. Headline exactly: \"Frische wie in Italien\". Round badge exactly: \"32 Wäschen\". Small line exactly: \"Für Weißes & Buntes\". Blue and white, the bottle large in the centre.",
+   "idempotency_key": "thesis-exp1-G3706",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2965",
+  "task": "V01",
+  "medium": "video",
+  "model": "seedance",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+   "idempotency_key": "thesis-exp1-G2965",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G5443",
+  "task": "I01",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5443",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4350",
+  "task": "I07",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G4350",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3222",
+  "task": "I10",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G3222",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3846",
+  "task": "I21",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G3846",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G8233",
+  "task": "I20",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G8233",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G5388",
+  "task": "I09",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+   "idempotency_key": "thesis-exp1-G5388",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G7568",
+  "task": "I20",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G7568",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G4765",
+  "task": "I12",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"DER DUFT, DER BLEIBT\". Small line at the bottom exactly: \"Erhältlich bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G4765",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6083",
+  "task": "I07",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G6083",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6048",
+  "task": "I04",
+  "medium": "image",
+  "model": "nano-banana",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "16:9",
+   "text": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp1-G6048"
+  }
+ },
+ {
+  "code": "G7358",
+  "task": "I02",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+   "idempotency_key": "thesis-exp1-G7358",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8442",
+  "task": "I04",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp1-G8442"
+  }
+ },
+ {
+  "code": "G1924",
+  "task": "V06",
+  "medium": "video",
+  "model": "gemini-omni-flash-12",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "gemini-omni-flash-12",
+   "aspect_ratio": "16:9",
+   "text": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+   "idempotency_key": "thesis-exp1-G1924",
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G1497",
+  "task": "I22",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G1497",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G5823",
+  "task": "I15",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "Both products side by side on a white shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5823",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    },
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9609",
+  "task": "I10",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G9609",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4272",
+  "task": "I24",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G4272",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G9587",
+  "task": "I15",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "Both products side by side on a white shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+   "idempotency_key": "thesis-exp1-G9587",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    },
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9908",
+  "task": "I14",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+   "idempotency_key": "thesis-exp1-G9908",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8876",
+  "task": "I11",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G8876",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1094620929938757"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1880",
+  "task": "I23",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "4:3",
+   "text": "The man from the avatar photo in a laundry room lifting a fresh towel to his face, the detergent bottle on the washing machine. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G1880",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G1379",
+  "task": "I12",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"DER DUFT, DER BLEIBT\". Small line at the bottom exactly: \"Erhältlich bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G1379",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9316",
+  "task": "I07",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G9316",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2634",
+  "task": "V04",
+  "medium": "video",
+  "model": "seedance",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "[Avatar] in a bathroom splashes after shave on his cheeks, looks at the camera and says in English: \"Fresh. Every single morning.\" Clear speech with lip sync.",
+   "idempotency_key": "thesis-exp1-G2634",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G1318",
+  "task": "I21",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G1318",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G7522",
+  "task": "I07",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G7522",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8639",
+  "task": "I05",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+   "idempotency_key": "thesis-exp1-G8639"
+  }
+ },
+ {
+  "code": "G6705",
+  "task": "I02",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+   "idempotency_key": "thesis-exp1-G6705",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5512",
+  "task": "I24",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5512",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G5017",
+  "task": "I03",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5017",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2935",
+  "task": "I18",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The diffuser seen from a three-quarter angle on a wooden tray, packaging design unchanged, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp1-G2935",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6210",
+  "task": "I01",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp1-G6210",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8731",
+  "task": "I20",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G8731",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G8811",
+  "task": "I16",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp1-G8811",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5381",
+  "task": "I13",
+  "medium": "image",
+  "model": "nano-banana",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "16:9",
+   "text": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+   "idempotency_key": "thesis-exp1-G5381"
+  }
+ },
+ {
+  "code": "G5882",
+  "task": "I19",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+   "idempotency_key": "thesis-exp1-G5882",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1099124149676311"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G7216",
+  "task": "I20",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G7216",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G2118",
+  "task": "I16",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp1-G2118",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4219",
+  "task": "I14",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+   "idempotency_key": "thesis-exp1-G4219",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4037",
+  "task": "I13",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+   "idempotency_key": "thesis-exp1-G4037"
+  }
+ },
+ {
+  "code": "G2478",
+  "task": "I17",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the scene of the reference ad: a hand holding my product in the same kind of kitchen setting. My product must match its photo exactly. No text in the image.",
+   "idempotency_key": "thesis-exp1-G2478",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1403898141212905"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2878",
+  "task": "V06",
+  "medium": "video",
+  "model": "seedance",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "16:9",
+   "text": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+   "idempotency_key": "thesis-exp1-G2878",
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G6837",
+  "task": "V05",
+  "medium": "video",
+  "model": "seedance",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "Bring the scene of the reference ad to life with my product: a hand presses the spray trigger once in a kitchen. Quiet ambient kitchen sound. The bottle must match its photo.",
+   "idempotency_key": "thesis-exp1-G6837",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1403898141212905"
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G9921",
+  "task": "I01",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp1-G9921",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6258",
+  "task": "I05",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+   "idempotency_key": "thesis-exp1-G6258"
+  }
+ },
+ {
+  "code": "G8761",
+  "task": "V01",
+  "medium": "video",
+  "model": "gemini-omni-flash-12",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "gemini-omni-flash-12",
+   "aspect_ratio": "9:16",
+   "text": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+   "idempotency_key": "thesis-exp1-G8761",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G4217",
+  "task": "I16",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp1-G4217",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2245",
+  "task": "I09",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+   "idempotency_key": "thesis-exp1-G2245",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4329",
+  "task": "I08",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Story ad for the detergent. Headline exactly: \"Frische wie in Italien\". Round badge exactly: \"32 Wäschen\". Small line exactly: \"Für Weißes & Buntes\". Blue and white, the bottle large in the centre.",
+   "idempotency_key": "thesis-exp1-G4329",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9188",
+  "task": "I05",
+  "medium": "image",
+  "model": "nano-banana",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "1:1",
+   "text": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+   "idempotency_key": "thesis-exp1-G9188"
+  }
+ },
+ {
+  "code": "G2141",
+  "task": "I01",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp1-G2141",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3480",
+  "task": "I06",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+   "idempotency_key": "thesis-exp1-G3480",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G7596",
+  "task": "I06",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+   "idempotency_key": "thesis-exp1-G7596",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1426",
+  "task": "I23",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "The man from the avatar photo in a laundry room lifting a fresh towel to his face, the detergent bottle on the washing machine. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G1426",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G2188",
+  "task": "I16",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp1-G2188",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9968",
+  "task": "I17",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the scene of the reference ad: a hand holding my product in the same kind of kitchen setting. My product must match its photo exactly. No text in the image.",
+   "idempotency_key": "thesis-exp1-G9968",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1403898141212905"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9409",
+  "task": "I14",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+   "idempotency_key": "thesis-exp1-G9409",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1026",
+  "task": "I11",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G1026",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1094620929938757"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8673",
+  "task": "V03",
+  "medium": "video",
+  "model": "seedance",
+  "run": 1,
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+   "idempotency_key": "thesis-exp1-G8673",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G6789",
+  "task": "I10",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G6789",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9419",
+  "task": "I14",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+   "idempotency_key": "thesis-exp1-G9419",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1963",
+  "task": "I04",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "16:9",
+   "text": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp1-G1963"
+  }
+ },
+ {
+  "code": "G1383",
+  "task": "I03",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+   "idempotency_key": "thesis-exp1-G1383",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9098",
+  "task": "I42",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The spray bottle seen slightly from below against a plain pale yellow background; bottle shape, trigger and label exactly as in the photo, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9098",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G8543",
+  "task": "I47",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G8543",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G8586",
+  "task": "I26",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The after shave bottle on a white bathroom sink next to a shaving brush and a folded towel, clean daylight. No text overlay.",
+   "idempotency_key": "thesis-exp2-G8586",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6565",
+  "task": "I40",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp2-G6565",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2882",
+  "task": "I29",
+  "medium": "image",
+  "model": "nano-banana",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "9:16",
+   "text": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp2-G2882"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G3590",
+  "task": "I40",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp2-G3590",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4911",
+  "task": "I48",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "16:9",
+   "text": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G4911",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2113",
+  "task": "I33",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+   "idempotency_key": "thesis-exp2-G2113",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G7539",
+  "task": "I44",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G7539",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G5455",
+  "task": "I33",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+   "idempotency_key": "thesis-exp2-G5455",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G8699",
+  "task": "I26",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The after shave bottle on a white bathroom sink next to a shaving brush and a folded towel, clean daylight. No text overlay.",
+   "idempotency_key": "thesis-exp2-G8699",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G5641",
+  "task": "I39",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "The three products side by side on a bathroom shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5641",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    },
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    },
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G9817",
+  "task": "I45",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "4:3",
+   "text": "The woman from the avatar photo placing the reed diffuser on a shelf in a living room, seen from the side with her face clearly visible. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9817",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G5245",
+  "task": "I40",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp2-G5245",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1712",
+  "task": "I46",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+   "idempotency_key": "thesis-exp2-G1712",
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6578",
+  "task": "I35",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G6578",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1150",
+  "task": "I41",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Packaging unchanged and label legible. No text in the image.",
+   "idempotency_key": "thesis-exp2-G1150",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1099124149676311"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2682",
+  "task": "I30",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+   "idempotency_key": "thesis-exp2-G2682"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1245",
+  "task": "I36",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"FRISCH RASIERT. GUT GEKÜHLT.\" Small line at the bottom exactly: \"Jetzt bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G1245",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G7965",
+  "task": "I44",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G7965",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G9447",
+  "task": "I32",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9447",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4127",
+  "task": "I36",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"FRISCH RASIERT. GUT GEKÜHLT.\" Small line at the bottom exactly: \"Jetzt bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G4127",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G7400",
+  "task": "I39",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "The three products side by side on a bathroom shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+   "idempotency_key": "thesis-exp2-G7400",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    },
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    },
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G5116",
+  "task": "I47",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5116",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2017",
+  "task": "I38",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2017",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G5686",
+  "task": "I25",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5686",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1590",
+  "task": "I32",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+   "idempotency_key": "thesis-exp2-G1590",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2970",
+  "task": "I35",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G2970",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2961",
+  "task": "I27",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2961",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4442",
+  "task": "I31",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+   "idempotency_key": "thesis-exp2-G4442",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1070",
+  "task": "I40",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+   "idempotency_key": "thesis-exp2-G1070",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1058118377274505"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2324",
+  "task": "I44",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2324",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G3235",
+  "task": "I45",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "The woman from the avatar photo placing the reed diffuser on a shelf in a living room, seen from the side with her face clearly visible. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G3235",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1185",
+  "task": "I33",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+   "idempotency_key": "thesis-exp2-G1185",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G7727",
+  "task": "I48",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G7727",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G9600",
+  "task": "I25",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9600",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1929",
+  "task": "I30",
+  "medium": "image",
+  "model": "nano-banana",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "16:9",
+   "text": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+   "idempotency_key": "thesis-exp2-G1929"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4424",
+  "task": "I37",
+  "medium": "image",
+  "model": "nano-banana",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "9:16",
+   "text": "Typographic title card: cream background, large dark green text exactly: \"5 Tipps für frische Wäsche\", below it smaller exactly: \"Tipp 1: Weniger ist mehr\". Nothing else.",
+   "idempotency_key": "thesis-exp2-G4424"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1145",
+  "task": "I30",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+   "idempotency_key": "thesis-exp2-G1145"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6205",
+  "task": "I43",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo holding the fabric softener bottle with both hands in a laundry room, looking at the camera. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6205",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6640",
+  "task": "I28",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6640",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6192",
+  "task": "I29",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp2-G6192"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2881",
+  "task": "I38",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2881",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2414",
+  "task": "I43",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo holding the fabric softener bottle with both hands in a laundry room, looking at the camera. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2414",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1297",
+  "task": "I38",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G1297",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2591",
+  "task": "I41",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Packaging unchanged and label legible. No text in the image.",
+   "idempotency_key": "thesis-exp2-G2591",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1099124149676311"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G9812",
+  "task": "I37",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Typographic title card: cream background, large dark green text exactly: \"5 Tipps für frische Wäsche\", below it smaller exactly: \"Tipp 1: Weniger ist mehr\". Nothing else.",
+   "idempotency_key": "thesis-exp2-G9812"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2155",
+  "task": "I34",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+   "idempotency_key": "thesis-exp2-G2155",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G7853",
+  "task": "I37",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Typographic title card: cream background, large dark green text exactly: \"5 Tipps für frische Wäsche\", below it smaller exactly: \"Tipp 1: Weniger ist mehr\". Nothing else.",
+   "idempotency_key": "thesis-exp2-G7853"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G7820",
+  "task": "I34",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+   "idempotency_key": "thesis-exp2-G7820",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2846",
+  "task": "I35",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G2846",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6753",
+  "task": "I31",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6753",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4229",
+  "task": "I44",
+  "medium": "image",
+  "model": "gpt-image-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G4229",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G8124",
+  "task": "I46",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+   "idempotency_key": "thesis-exp2-G8124",
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4746",
+  "task": "I35",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G4746",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G5648",
+  "task": "I25",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5648",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G3147",
+  "task": "I33",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+   "idempotency_key": "thesis-exp2-G3147",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1822",
+  "task": "I29",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp2-G1822"
+  },
+  "batch": 2
+ },
+ {
+  "code": "G1337",
+  "task": "I27",
+  "medium": "image",
+  "model": "nano-banana-2-1",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+   "idempotency_key": "thesis-exp2-G1337",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G4430",
+  "task": "I28",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G4430",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G6808",
+  "task": "I25",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6808",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2081",
+  "task": "I42",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The spray bottle seen slightly from below against a plain pale yellow background; bottle shape, trigger and label exactly as in the photo, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2081",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G9327",
+  "task": "I38",
+  "medium": "image",
+  "model": "nano-banana-2",
+  "run": 2,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9327",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  },
+  "batch": 2
+ },
+ {
+  "code": "G2507",
+  "task": "I01",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp3-G2507",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G5904",
+  "task": "I22",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G5904",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G2927",
+  "task": "I27",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+   "idempotency_key": "thesis-exp3-G2927",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G1999",
+  "task": "I23",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "The man from the avatar photo in a laundry room lifting a fresh towel to his face, the detergent bottle on the washing machine. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G1999",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G1544",
+  "task": "I31",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+   "idempotency_key": "thesis-exp3-G1544",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G7666",
+  "task": "I43",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo holding the fabric softener bottle with both hands in a laundry room, looking at the camera. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G7666",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G4908",
+  "task": "I06",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+   "idempotency_key": "thesis-exp3-G4908",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G4063",
+  "task": "I47",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G4063",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G4018",
+  "task": "I44",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G4018",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G1501",
+  "task": "I48",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G1501",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G2868",
+  "task": "I29",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp3-G2868"
+  },
+  "batch": 3
+ },
+ {
+  "code": "G1622",
+  "task": "I05",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+   "idempotency_key": "thesis-exp3-G1622"
+  },
+  "batch": 3
+ },
+ {
+  "code": "G3789",
+  "task": "I45",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "The woman from the avatar photo placing the reed diffuser on a shelf in a living room, seen from the side with her face clearly visible. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G3789",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G5992",
+  "task": "I02",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+   "idempotency_key": "thesis-exp3-G5992",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G9479",
+  "task": "I32",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+   "idempotency_key": "thesis-exp3-G9479",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G3703",
+  "task": "I20",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G3703",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G6605",
+  "task": "I03",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+   "idempotency_key": "thesis-exp3-G6605",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G9987",
+  "task": "I24",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G9987",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G2184",
+  "task": "I04",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp3-G2184"
+  },
+  "batch": 3
+ },
+ {
+  "code": "G2333",
+  "task": "I21",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp3-G2333",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G2731",
+  "task": "I46",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+   "idempotency_key": "thesis-exp3-G2731",
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  },
+  "batch": 3
+ },
+ {
+  "code": "G1411",
+  "task": "I26",
+  "medium": "image",
+  "model": "gpt-image-25-sunburst",
+  "run": 1,
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The after shave bottle on a white bathroom sink next to a shaving brush and a folded towel, clean daylight. No text overlay.",
+   "idempotency_key": "thesis-exp3-G1411",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  },
+  "batch": 3
+ }
+]

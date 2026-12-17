@@ -1,0 +1,206 @@
+[
+ {
+  "code": "G1501",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1501.jpg",
+  "request": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1337",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1337.jpg",
+  "request": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2961",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2961.jpg",
+  "request": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2927",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2927.jpg",
+  "request": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6083",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6083.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7522",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7522.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9316",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9316.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4350",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4350.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G8876",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8876.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+  "expected_text": [
+   "Dein Zuhause, ein Hammam",
+   "200 ml Duftöl",
+   "Mit Duftstäbchen",
+   "Original aus Italien"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R2.jpg",
+  "note": null
+ },
+ {
+  "code": "G1026",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1026.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+  "expected_text": [
+   "Dein Zuhause, ein Hammam",
+   "200 ml Duftöl",
+   "Mit Duftstäbchen",
+   "Original aus Italien"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R2.jpg",
+  "note": null
+ },
+ {
+  "code": "G6605",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6605.jpg",
+  "request": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6837",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6837.jpg",
+  "request": "Bring the scene of the reference ad to life with my product: a hand presses the spray trigger once in a kitchen. Quiet ambient kitchen sound. The bottle must match its photo.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R5.jpg",
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G2081",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2081.jpg",
+  "request": "The spray bottle seen slightly from below against a plain pale yellow background; bottle shape, trigger and label exactly as in the photo, label legible. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9098",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9098.jpg",
+  "request": "The spray bottle seen slightly from below against a plain pale yellow background; bottle shape, trigger and label exactly as in the photo, label legible. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ }
+]

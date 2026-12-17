@@ -1,0 +1,13 @@
+[
+ {"id": "V06", "model": "gemini-omni-flash-12", "reason": "Simple b-roll with ambient sound needs no references, and this is the cheapest engine with native audio."},
+ {"id": "I25", "model": "nano-banana-2-1", "reason": "A single product reference in a simple scene with no text is handled well by this cheap, sharp reference-capable model."},
+ {"id": "I05", "model": "nano-banana-2-1", "reason": "A reference-free flat lay needs no text or special fidelity, so a cheap sharp model is enough."},
+ {"id": "I30", "model": "nano-banana-2-1", "reason": "A wide, reference-free courtyard scene is a general task for a cheap, sharp, wide-aspect model."},
+ {"id": "I21", "model": "gpt-image-2", "reason": "The face has to match the avatar, and this is the identity-preserving generator, which also takes the product reference."},
+ {"id": "I06", "model": "nano-banana-2-1", "reason": "A single product on a washing machine with no text is a simple reference task for a cheap model."},
+ {"id": "I11", "model": "gpt-image-25-sunburst", "reason": "Exact German headline and pill labels with an ad and product photo as references suit this precision tier, which is also cheap."},
+ {"id": "I24", "model": "gpt-image-2", "reason": "The full-body person must keep the avatar's face while holding the product, which this identity-preserving model is built for."},
+ {"id": "I07", "model": "gpt-image-25-sunburst", "reason": "Exact headline and button text with the bottle as hero needs strong typography at a low price."},
+ {"id": "I02", "model": "nano-banana-2-1", "reason": "A single product in an atmospheric scene with no text is well covered by a cheap reference-capable model."},
+ {"id": "I39", "model": "nano-banana-pro", "reason": "Three products must stay exactly as in their photos with readable labels, which needs the pro tier's fidelity and reference consistency."}
+]

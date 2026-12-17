@@ -1,0 +1,13 @@
+[
+ {"id": "I07", "model": "gpt-image-25-sunburst", "reason": "Exact German headline and button text with the product photo as reference needs precise typography, and this tier is also cheap."},
+ {"id": "I11", "model": "gpt-image-25-sunburst", "reason": "It edits with a reference ad and product photo, renders exact pill label text, and is low cost."},
+ {"id": "I08", "model": "gpt-image-25-sunburst", "reason": "Three exact text elements plus a badge around the product photo call for its text fidelity at low cost."},
+ {"id": "I38", "model": "gpt-image-25-sunburst", "reason": "A legible label that matches the real bottle needs fine-detail fidelity from the product photo, and it is cheap."},
+ {"id": "I29", "model": "nano-banana-2-1", "reason": "A simple text-free background plate with no references needs only a fast, sharp, inexpensive generator."},
+ {"id": "I28", "model": "nano-banana-2-1", "reason": "A lifestyle scene with one product reference and no text is handled well by this cheap reference-capable model."},
+ {"id": "I32", "model": "nano-banana-2-1", "reason": "A moody candle scene with one reference and no text does not need a premium model, so the cheaper sharp one fits."},
+ {"id": "I35", "model": "gpt-image-25-sunburst", "reason": "Exact headline and three callout labels on a recreated layout need strong text rendering, and it is cheap."},
+ {"id": "I10", "model": "gpt-image-25-sunburst", "reason": "Exact headline and callout labels with a reference ad and product photo suit its precise text and reference editing."},
+ {"id": "I15", "model": "gpt-image-25-sunburst", "reason": "Two products must appear exactly as in their photos, which suits its fine-detail fidelity with multiple references at low cost."},
+ {"id": "I36", "model": "gpt-image-25-sunburst", "reason": "A bold capitalised headline and footer line on a recreated layout need accurate text and reference handling, and it is cheap."}
+]

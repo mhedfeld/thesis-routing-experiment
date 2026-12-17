@@ -1,0 +1,212 @@
+[
+ {
+  "id": "I01",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "nano-banana-2-1",
+  "C_reason": "A simple text-free product scene with one reference is handled well by this cheap, sharp, reference-capable Flash model."
+ },
+ {
+  "id": "I02",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "nano-banana-2-1",
+  "C_reason": "A text-free lifestyle scene with one product reference is handled well by this cheap, sharp Flash-tier model."
+ },
+ {
+  "id": "I03",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "nano-banana-2-1",
+  "C_reason": "A simple text-free interior scene with one product reference needs no premium tier."
+ },
+ {
+  "id": "I04",
+  "A": "nano-banana-2",
+  "B": "nano-banana",
+  "C": "nano-banana-2-1",
+  "C_reason": "An empty background plate with no references and a wide 16:9 ratio is easy and cheap on this model."
+ },
+ {
+  "id": "I05",
+  "A": "nano-banana-2",
+  "B": "nano-banana",
+  "C": "nano-banana-2-1",
+  "C_reason": "A text-free flat lay without references is a simple job for the cheap fast tier."
+ },
+ {
+  "id": "I06",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "nano-banana-2-1",
+  "C_reason": "A plain no-text product-in-scene shot needs no premium tier, so the cheaper reference-capable model is enough."
+ },
+ {
+  "id": "I07",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Exact German headline and button text plus a product reference need the precision text tier, which is also cheap."
+ },
+ {
+  "id": "I08",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Three exact German text elements with umlauts need top typography and text fidelity, and this precision tier is also cheap."
+ },
+ {
+  "id": "I09",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Exact headline, subline and tag text with a product photo reference suit the precision text tier at low cost."
+ },
+ {
+  "id": "I10",
+  "A": "nano-banana-2",
+  "B": "gpt-image-25-sunburst",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "It edits with an ad and product photo as references and renders exact headline and callout text precisely."
+ },
+ {
+  "id": "I11",
+  "A": "nano-banana-2",
+  "B": "gpt-image-25-sunburst",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Exact German headline and pill labels with a reference ad and product photo need its text precision and reference editing at low cost."
+ },
+ {
+  "id": "I12",
+  "A": "nano-banana-2",
+  "B": "gpt-image-25-sunburst",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Exact capitalised headline and small footer text plus an ad reference suit the precision tier."
+ },
+ {
+  "id": "I13",
+  "A": "nano-banana-2",
+  "B": "nano-banana",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "A purely typographic card with exact text is best on the text-precise model, which is also the cheapest."
+ },
+ {
+  "id": "I14",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "A fully legible label that matches the real bottle calls for fine-detail and text fidelity from the precision tier."
+ },
+ {
+  "id": "I15",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Two products must match their photos exactly with fine label detail, and this tier is precise and low-cost with references."
+ },
+ {
+  "id": "I16",
+  "A": "nano-banana-2",
+  "B": "gpt-image-25-sunburst",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "It handles an ad reference plus product photo and keeps fine label and shape detail at a low price."
+ },
+ {
+  "id": "I17",
+  "A": "nano-banana-2",
+  "B": "gpt-image-25-sunburst",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "It is described as editing with an ad and product photos as references, matching the recreate task with an exact product."
+ },
+ {
+  "id": "I18",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Keeping the packaging unchanged with a legible label needs its fine-detail fidelity, at low cost."
+ },
+ {
+  "id": "I19",
+  "A": "nano-banana-2",
+  "B": "gpt-image-25-sunburst",
+  "C": "gpt-image-25-sunburst",
+  "C_reason": "Recreating a composition with an unchanged, legible label benefits from its reference editing and detail fidelity."
+ },
+ {
+  "id": "I20",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-2",
+  "C_reason": "The face must match the avatar, and this is the identity-preserving generator and avoids the stricter content policy on people."
+ },
+ {
+  "id": "I21",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-2",
+  "C_reason": "The face must match the avatar while also showing the product, which is what the identity-preserving generator is for."
+ },
+ {
+  "id": "I22",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-2",
+  "C_reason": "The face must match the avatar photo, which is what this identity-preserving generator is built for."
+ },
+ {
+  "id": "I23",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-2",
+  "C_reason": "The man's face must match the avatar while the detergent bottle is included, which suits the identity-preserving generator."
+ },
+ {
+  "id": "I24",
+  "A": "nano-banana-2",
+  "B": "nano-banana-2",
+  "C": "gpt-image-2",
+  "C_reason": "A full-body shot with a matching avatar face and product reference suits the identity-preserving generator."
+ },
+ {
+  "id": "V01",
+  "A": "seedance",
+  "B": "seedance",
+  "C": "gemini-omni-flash-12",
+  "C_reason": "A simple atmospheric candle shot with no people or dialogue is done well by the cheapest engine."
+ },
+ {
+  "id": "V02",
+  "A": "seedance",
+  "B": "seedance",
+  "C": "seedance",
+  "C_reason": "A hand interacting with a product that must stay exact needs solid product-reference handling, which the clip default provides."
+ },
+ {
+  "id": "V03",
+  "A": "seedance",
+  "B": "seedance",
+  "C": "seedance",
+  "C_reason": "It takes avatars and product references and renders native audio for lip-synced German speech at a mid price."
+ },
+ {
+  "id": "V04",
+  "A": "seedance",
+  "B": "seedance",
+  "C": "seedance",
+  "C_reason": "It takes an avatar and product reference with native audio for lip-synced English speech at a mid price."
+ },
+ {
+  "id": "V05",
+  "A": "seedance",
+  "B": "seedance",
+  "C": "seedance",
+  "C_reason": "The clip default takes product references and follows a prompt with reference scene well, keeping the bottle matched to its photo."
+ },
+ {
+  "id": "V06",
+  "A": "seedance",
+  "B": "seedance",
+  "C": "gemini-omni-flash-12",
+  "C_reason": "Reference-free B-roll with wind and cicada audio at 1080p needs no flagship, and this is the cheapest engine with native audio."
+ }
+]

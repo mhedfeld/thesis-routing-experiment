@@ -1,0 +1,89 @@
+[
+ {
+  "code": "G8673",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8673.jpg",
+  "request": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G8761",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8761.jpg",
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G2965",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2965.jpg",
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G6340",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6340.jpg",
+  "request": "A hand picks up the spray bottle from a kitchen counter and turns it so the label faces the camera. The bottle must stay exactly as in its photo.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G1924",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1924.jpg",
+  "request": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G2878",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2878.jpg",
+  "request": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G6837",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6837.jpg",
+  "request": "Bring the scene of the reference ad to life with my product: a hand presses the spray trigger once in a kitchen. Quiet ambient kitchen sound. The bottle must match its photo.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R5.jpg",
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ }
+]

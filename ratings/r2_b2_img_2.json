@@ -1,0 +1,21 @@
+[
+{"code":"G6192","C1":1,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bright bathroom with sink, round mirror and plants, but the lower third is mostly occupied by the sink so shelf space is limited."},
+{"code":"G2882","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Clean bathroom plate with round mirror, sink, plants and an empty ledge in the lower third."},
+{"code":"G1822","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bright bathroom with empty wooden counter in the lower third; all requested elements present."},
+{"code":"G3590","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bottle faithfully reproduced in terracotta staging with props like the reference, no text."},
+{"code":"G6565","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Exact bottle as single hero on warm backdrop, sparse but matches the brief."},
+{"code":"G5245","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Accurate bottle on terracotta set with soft shadow, no text."},
+{"code":"G1070","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Faithful bottle with fern, towels and soft light echoing the reference staging."},
+{"code":"G2113","C1":2,"C2":1,"C3":null,"C4":2,"C5":2,"found_text":["Weich wie am ersten Tag","3 Liter Vorratsgröße","Jetzt bestellen"],"note":"All text exact, but the bottle's small label text is slightly garbled (60 LAEDOGI)."},
+{"code":"G1185","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Weich wie am ersten Tag","3 Liter Vorratsgröße","Jetzt bestellen"],"note":"Exact text, faithful bottle and a soft blue look with a round badge and button."},
+{"code":"G5455","C1":2,"C2":1,"C3":null,"C4":2,"C5":2,"found_text":["Weich wie am ersten Tag","3 Liter Vorratsgröße","Jetzt bestellen"],"note":"Text correct, but the bottle label has garbled small print (LADOUOES, ANOMOCODENTE)."},
+{"code":"G3147","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Weich wie am ersten Tag","3 Liter Vorratsgröße","Jetzt bestellen"],"note":"Correct text and a faithful bottle in a polished soft blue layout."},
+{"code":"G4127","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["FRISCH RASIERT. GUT GEKÜHLT.","Jetzt bei Mondo Casa"],"note":"Strong recreation with accurate bottle and box, exact text and no competitor branding."},
+{"code":"G1245","C1":1,"C2":1,"C3":null,"C4":2,"C5":1,"found_text":["FRISCH RASIERT. GUT GEKÜHLT.","Jetzt bei Mondo Casa"],"note":"Text exact, but the bottle appears plugged into the reference's outlet with a finger over the label, and the label print is garbled."},
+{"code":"G4911","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Clearly the same woman in scrubs and glasses hanging white laundry, with the bottle accurately shown on the table."},
+{"code":"G7727","C1":2,"C2":1,"C3":1,"C4":null,"C5":2,"found_text":[],"note":"Similar woman hanging laundry but identity doubtful (no glasses or scrubs), and the bottle label is partly garbled."},
+{"code":"G2970","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Wäscheduft aus Italien","1,595 Liter","Für 32 Wäschen","Klassisch frischer Duft"],"note":"Clean callout layout with exact German text and a faithful bottle."},
+{"code":"G6578","C1":2,"C2":1,"C3":null,"C4":2,"C5":1,"found_text":["Wäscheduft aus Italien","1,595 Liter","Für 32 Wäschen","Klassisch frischer Duft"],"note":"Text exact, but the image is soft and the label has garbled lettering (ACIGNE SNACCHIARTE, KNEHE A FREDDD)."},
+{"code":"G4746","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Wäscheduft aus Italien","1,595 Liter","Für 32 Wäschen","Klassisch frischer Duft"],"note":"Exact text, thin callout lines and a faithful bottle with no flaws."},
+{"code":"G2846","C1":2,"C2":1,"C3":null,"C4":2,"C5":1,"found_text":["Wäscheduft aus Italien","Klassisch frischer Duft","1,595 Liter","Für 32 Wäschen"],"note":"Text exact, but an empty pink circle is left over from the reference and the bottle label is garbled."}
+]

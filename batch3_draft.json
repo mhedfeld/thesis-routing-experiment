@@ -1,0 +1,166 @@
+{
+ "status": "DRAFT of 15 December 2026. Nothing generated, no credits spent. Needs the author's go-ahead.",
+ "why": "The 48 image tasks use 6 products of one shop, 2 avatars and 6 reference ads.",
+ "design": {
+  "tasks": 36,
+  "series": "A (Nano Banana 2), B (current rules), C (agent), S (Sunburst) on every task, as in batches 1 and 2",
+  "parts": {
+   "reference": "18 tasks: recreate a long-running ad of another brand for one of the shop's products. 18 brands, 18 different products.",
+   "person": "12 tasks: 12 different stock avatars with 12 different products.",
+   "plain": "6 tasks without product photo or avatar (the thesis has only seven of these)."
+  },
+  "performance_proxy": "Meta's Ad Library publishes no results. 'Well performing' is approximated by: still active and running for more than 90 days (caite Discover, sorted by impressions). 6,042 image ads of physical products met this on 15 December 2026.",
+  "rating": "AI raters first, then the two people rate batches 1 to 3 in one pass.",
+  "cost_estimate_credits": {
+   "reference_task": 100,
+   "person_task": 123,
+   "plain_task": 130,
+   "total": 4100,
+   "euro_on_reference_plan": 11.35,
+   "basis": "quotes of 15 December 2026 with one product photo pinned per product, as in the earlier runs; Sunburst costs as much as Nano Banana 2 when all five product photos are sent"
+  }
+ },
+ "reference_ads": [
+  {
+   "brand": "Woolino",
+   "vertical": "baby",
+   "catalog_id": "competitor:469973122534974",
+   "days_running": 780,
+   "format": "product line-up photo, no text"
+  },
+  {
+   "brand": "Horace",
+   "vertical": "men's grooming",
+   "catalog_id": "competitor:1137003644128373",
+   "days_running": 807
+  },
+  {
+   "brand": "Flavor God",
+   "vertical": "food",
+   "catalog_id": "competitor:535549316189098",
+   "days_running": 493,
+   "format": "hand-held phone photo"
+  },
+  {
+   "brand": "Glamira",
+   "vertical": "jewellery",
+   "catalog_id": "competitor:2241255686383846",
+   "days_running": 366
+  },
+  {
+   "brand": "Intimina",
+   "vertical": "health",
+   "catalog_id": "competitor:931836389247903",
+   "days_running": 253,
+   "format": "product, headline, discount badge, button"
+  },
+  {
+   "brand": "Four Sigmatic",
+   "vertical": "coffee",
+   "catalog_id": "competitor:1322418776573904",
+   "days_running": 227
+  },
+  {
+   "brand": "goodr",
+   "vertical": "eyewear",
+   "catalog_id": "competitor:1606784107216694",
+   "days_running": 206,
+   "format": "action photo with large headline; shows a person"
+  },
+  {
+   "brand": "HABA",
+   "vertical": "toys",
+   "catalog_id": "competitor:1645266630100770",
+   "days_running": 187,
+   "format": "boxes with German headline"
+  },
+  {
+   "brand": "Therabody",
+   "vertical": "beauty device",
+   "catalog_id": "competitor:2045622016002347",
+   "days_running": 183,
+   "format": "person with product, price tag; shows a person"
+  },
+  {
+   "brand": "Zooki",
+   "vertical": "supplements",
+   "catalog_id": "competitor:1659823605264445",
+   "days_running": 167,
+   "format": "product range with struck-through price"
+  },
+  {
+   "brand": "Otherland",
+   "vertical": "candles",
+   "catalog_id": "competitor:1555131045828348",
+   "days_running": 166
+  },
+  {
+   "brand": "Junglück",
+   "vertical": "skincare",
+   "catalog_id": "competitor:1878127919564692",
+   "days_running": 154
+  },
+  {
+   "brand": "COROS",
+   "vertical": "sport watches",
+   "catalog_id": "competitor:2201740367310019",
+   "days_running": 148
+  },
+  {
+   "brand": "McGee & Co",
+   "vertical": "furniture",
+   "catalog_id": "competitor:1027703466877510",
+   "days_running": 142
+  },
+  {
+   "brand": "Litter-Robot",
+   "vertical": "pets",
+   "catalog_id": "competitor:2189490144926094",
+   "days_running": 127
+  },
+  {
+   "brand": "Keychron",
+   "vertical": "electronics",
+   "catalog_id": "competitor:867503276413516",
+   "days_running": 116
+  },
+  {
+   "brand": "Clean People",
+   "vertical": "laundry",
+   "catalog_id": "competitor:974771252056286",
+   "days_running": 115
+  },
+  {
+   "brand": "Converse",
+   "vertical": "footwear",
+   "catalog_id": "competitor:4000538826907451",
+   "days_running": 95
+  }
+ ],
+ "reference_ads_note": "Formats are filled in only for the ads I looked at. Each ad is to be viewed before use; ads that show a private person's post (for example a customer testimonial screenshot) are left out.",
+ "products": {
+  "available": "51 products in the workspace, all from one shop (household and body care), in about a dozen packaging shapes",
+  "shapes_to_cover": [
+   "detergent bottle",
+   "powder box",
+   "trigger spray",
+   "5 l canister",
+   "XXL softener bottle",
+   "reed diffuser in gift box",
+   "cream jar",
+   "glass aftershave bottle",
+   "candle in glass",
+   "scent sachets",
+   "plug-in device",
+   "aerosol room spray",
+   "small laundry-perfume bottle",
+   "bath foam",
+   "shower gel",
+   "odour-absorber gel",
+   "bleach bottle",
+   "refill flacon"
+  ],
+  "other_brands": "Products of other companies cannot be taken from their ads. They would have to be added to caite with photos the author owns or may use."
+ },
+ "avatars": "The catalogue lists at least 200 stock avatars. Twelve are to be picked by looking at the thumbnails, balanced for gender, age and skin tone."
+}

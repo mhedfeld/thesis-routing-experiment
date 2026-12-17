@@ -1,0 +1,13 @@
+[
+{"id":"I15","model":"M02","reason":"Two product photos must be reproduced exactly with legible labels, which the precision tier does cheaply."},
+{"id":"I18","model":"M02","reason":"Unchanged packaging and legible label call for the precision tier at low cost."},
+{"id":"I39","model":"M02","reason":"Three products with exact labels suit the precision tier and it is the cheapest adequate option."},
+{"id":"I01","model":"M02","reason":"A simple product scene with one reference is handled well and cheaply by the precision tier."},
+{"id":"I12","model":"M02","reason":"Exact German headline text plus an ad and product reference match the precision tier's text and reference-edit strengths."},
+{"id":"I03","model":"M02","reason":"A simple single-product scene with one reference is cheapest and good enough on the precision tier."},
+{"id":"I46","model":"M09","reason":"Face must match the avatar, which the identity-preserving generator is built for."},
+{"id":"I36","model":"M02","reason":"Exact headline and footer text with an ad and product reference fit the precision tier."},
+{"id":"I48","model":"M09","reason":"Avatar identity must be preserved alongside a product reference, matching the identity-preserving generator."},
+{"id":"I32","model":"M02","reason":"A single-reference atmospheric product scene is adequately and cheaply served by the precision tier."},
+{"id":"I28","model":"M02","reason":"A simple bedside scene with one product reference is cheapest on the precision tier with good fidelity."}
+]

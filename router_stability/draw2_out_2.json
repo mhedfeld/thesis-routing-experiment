@@ -1,0 +1,13 @@
+[
+ {"id": "I38", "model": "gpt-image-25-sunburst", "reason": "Exact label fidelity and legible fine text are needed, and this precision tier is also the cheapest."},
+ {"id": "I17", "model": "gpt-image-25-sunburst", "reason": "It edits with a reference ad and product photo and keeps the product exact at low cost."},
+ {"id": "I09", "model": "gpt-image-25-sunburst", "reason": "Three exact text strings including an umlaut need strong typography, and it is cheap."},
+ {"id": "I19", "model": "gpt-image-25-sunburst", "reason": "Reference-ad composition with an unchanged, legible label suits this precision reference-editing tier."},
+ {"id": "I42", "model": "gpt-image-25-sunburst", "reason": "Exact bottle shape and legible label call for the high-fidelity detail tier, which is also cheap."},
+ {"id": "I28", "model": "nano-banana-2-1", "reason": "A simple lifestyle scene with a reference product needs no premium tier, and this one is cheap and takes references."},
+ {"id": "I46", "model": "gpt-image-2", "reason": "It is the identity-preserving generator, so the face will match the avatar."},
+ {"id": "V04", "model": "seedance", "reason": "It takes both the product reference and an avatar, which suits a lip-synced spoken line."},
+ {"id": "I15", "model": "gpt-image-25-sunburst", "reason": "Two products must each match their photos with legible labels, which this tier handles at low cost."},
+ {"id": "I48", "model": "gpt-image-2", "reason": "The avatar's face must match, and this is the identity-preserving model that accepts a product reference."},
+ {"id": "I47", "model": "gpt-image-2", "reason": "It preserves the avatar's identity while including the product as a reference."}
+]

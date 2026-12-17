@@ -1,0 +1,13 @@
+[
+ {"id": "I37", "model": "gpt-image-25-sunburst", "reason": "Pure typography with exact German text needs precise text rendering, and this model is the cheapest at 9 credits with no references."},
+ {"id": "I44", "model": "gpt-image-2", "reason": "The face must match the avatar while holding the product, which suits the identity-preserving generator."},
+ {"id": "I21", "model": "gpt-image-2", "reason": "The face must match the avatar while holding the bottle, which suits the identity-preserving generator."},
+ {"id": "I30", "model": "nano-banana-2-1", "reason": "A reference-free scenic photo needs no premium tier, and this sharp, cheap Flash model does it well."},
+ {"id": "I31", "model": "gpt-image-25-sunburst", "reason": "It keeps product fidelity from the photo reference at a low price."},
+ {"id": "I11", "model": "gpt-image-25-sunburst", "reason": "Recreating a reference ad layout with the product and exact headline and pill text suits this precision model that edits with ad and product references."},
+ {"id": "I05", "model": "nano-banana-2-1", "reason": "A simple reference-free flat lay is handled well by this cheap, sharp model."},
+ {"id": "V05", "model": "seedance", "reason": "It takes product references so the bottle matches its photo, and handles a short scene with ambient sound."},
+ {"id": "V06", "model": "gemini-omni-flash-12", "reason": "Simple b-roll with native audio and no references is done well by the cheapest engine with 1080p."},
+ {"id": "I07", "model": "gpt-image-25-sunburst", "reason": "A product ad with exact headline and button text needs precise typography and product fidelity at low cost."},
+ {"id": "I42", "model": "gpt-image-25-sunburst", "reason": "Exact bottle shape, trigger and a legible label call for the fine-detail precision tier."}
+]

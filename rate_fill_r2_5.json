@@ -1,0 +1,243 @@
+[
+ {
+  "code": "G2965",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2965.jpg",
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G8761",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8761.jpg",
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": "Video: the file is a contact sheet of six frames in time order (left to right, top to bottom). Do not score C6."
+ },
+ {
+  "code": "G2141",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2141.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2507",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2507.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6210",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6210.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9921",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9921.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5443",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5443.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1929",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1929.jpg",
+  "request": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1145",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1145.jpg",
+  "request": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2682",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2682.jpg",
+  "request": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4272",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4272.jpg",
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9987",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9987.jpg",
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5512",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5512.jpg",
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4063",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4063.jpg",
+  "request": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G8543",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8543.jpg",
+  "request": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5116",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5116.jpg",
+  "request": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7358",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7358.jpg",
+  "request": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6705",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6705.jpg",
+  "request": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5992",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5992.jpg",
+  "request": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ }
+]

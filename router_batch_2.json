@@ -1,0 +1,118 @@
+[
+ {
+  "id": "I07",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I15",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "Both products side by side on a white shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+  "attached": [
+   "2 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle); Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)"
+  ]
+ },
+ {
+  "id": "I17",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the scene of the reference ad: a hand holding my product in the same kind of kitchen setting. My product must match its photo exactly. No text in the image.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I20",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I23",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "The man from the avatar photo in a laundry room lifting a fresh towel to his face, the detergent bottle on the washing machine. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I24",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "V01",
+  "medium": "video",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "V02",
+  "medium": "video",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "A hand picks up the spray bottle from a kitchen counter and turns it so the label faces the camera. The bottle must stay exactly as in its photo.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "V03",
+  "medium": "video",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "V04",
+  "medium": "video",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "[Avatar] in a bathroom splashes after shave on his cheeks, looks at the camera and says in English: \"Fresh. Every single morning.\" Clear speech with lip sync.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ }
+]

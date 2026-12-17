@@ -1,0 +1,116 @@
+[
+ {
+  "id": "I34",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I21",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "V02",
+  "medium": "video",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "A hand picks up the spray bottle from a kitchen counter and turns it so the label faces the camera. The bottle must stay exactly as in its photo.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I44",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I33",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I07",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I10",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "V04",
+  "medium": "video",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "[Avatar] in a bathroom splashes after shave on his cheeks, looks at the camera and says in English: \"Fresh. Every single morning.\" Clear speech with lip sync.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I09",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "I31",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ }
+]

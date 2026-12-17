@@ -1,0 +1,12 @@
+[
+{"id":"I34","model":"M02","reason":"Exact German headline and small line need text fidelity, and M02 is cheap with a product reference."},
+{"id":"I21","model":"M09","reason":"The face must match the avatar, which is what the identity-preserving generator is for."},
+{"id":"V02","model":"M04","reason":"Product reference input at a low per-second price keeps the bottle faithful."},
+{"id":"I44","model":"M09","reason":"Identity-preserving generation keeps the avatar's face while holding the product."},
+{"id":"I33","model":"M02","reason":"Three exact text elements need precise text rendering at low cost."},
+{"id":"I07","model":"M02","reason":"Exact headline and button text with the bottle as hero suit the precision tier at low cost."},
+{"id":"I10","model":"M02","reason":"It edits with an ad and a product photo as references and renders the exact callout text."},
+{"id":"V04","model":"M13","reason":"Needs synchronized native audio and lip-synced speech with an avatar reference at moderate cost."},
+{"id":"I09","model":"M02","reason":"Headline, subline and tag must be exact, and the precision tier is the cheapest strong option."},
+{"id":"I31","model":"M11","reason":"A simple no-text product scene in daylight is handled well by this cheap fast model."}
+]

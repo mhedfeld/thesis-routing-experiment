@@ -1,0 +1,128 @@
+[
+ {
+  "id": "I40",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I14",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "I41",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Packaging unchanged and label legible. No text in the image.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I33",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I28",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ },
+ {
+  "id": "V04",
+  "medium": "video",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "[Avatar] in a bathroom splashes after shave on his cheeks, looks at the camera and says in English: \"Fresh. Every single morning.\" Clear speech with lip sync.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I20",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I34",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I46",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+  "attached": [
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I24",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "V01",
+  "medium": "video",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+[
+{"id":"I42","model":"gpt-image-25-sunburst","reason":"Exact bottle shape and legible label from one photo needs fine-detail fidelity, and this model is the cheapest option at 14 credits."},
+{"id":"I45","model":"gpt-image-2","reason":"The face must match the avatar, and this is the identity-preserving generator, which also handles the product reference."},
+{"id":"I30","model":"gpt-image-25-sunburst","reason":"A plain scene with no references is a simple job, and this model is the cheapest at 9 credits."},
+{"id":"I25","model":"gpt-image-25-sunburst","reason":"A single product reference in a simple scene is handled well by the cheapest precise model."},
+{"id":"I28","model":"gpt-image-25-sunburst","reason":"One product in a calm scene needs good detail fidelity at the lowest cost."},
+{"id":"I39","model":"gpt-image-25-sunburst","reason":"Three labels must be exact, so the fine-detail model fits, and at 24 credits it costs no more than the alternatives."},
+{"id":"I43","model":"gpt-image-2","reason":"The face must match the avatar while holding the product, which suits the identity-preserving model."},
+{"id":"I40","model":"gpt-image-25-sunburst","reason":"It is built to edit with an ad and product photos as references and keeps packaging detail, at a low price."},
+{"id":"I41","model":"gpt-image-25-sunburst","reason":"Recreating a reference composition with a legible, unchanged label suits this precision model and its low price."},
+{"id":"I48","model":"gpt-image-2","reason":"The face must match the avatar and the detergent bottle must stay accurate, which suits the identity-preserving model."},
+{"id":"I36","model":"gpt-image-25-sunburst","reason":"Exact German headline and footer text plus an ad reference suit its text precision at low cost."},
+{"id":"I34","model":"gpt-image-25-sunburst","reason":"Two exact text lines and a faithful candle product suit its text and detail fidelity at low cost."}
+]

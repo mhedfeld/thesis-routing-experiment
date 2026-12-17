@@ -1,0 +1,13 @@
+[
+ {"id": "V02", "model": "seedance", "reason": "Takes product references for a faithful bottle in a simple hand action at a moderate price."},
+ {"id": "I43", "model": "gpt-image-2", "reason": "Identity-preserving generator suits matching the avatar's face while holding the product."},
+ {"id": "I35", "model": "gpt-image-25-sunburst", "reason": "Precision tier is strong on exact text and edits with a reference ad and product photo, at low cost."},
+ {"id": "V03", "model": "seedance", "reason": "Takes avatars and product references with native audio for lip-synced German speech."},
+ {"id": "V01", "model": "gemini-omni-flash-12", "reason": "A simple atmospheric push-in with no people needs only a cheap 1080p engine with a product reference."},
+ {"id": "I31", "model": "nano-banana-2-1", "reason": "A simple product scene with no text is handled well by this sharp, cheap model with reference support."},
+ {"id": "I26", "model": "nano-banana-2-1", "reason": "A simple product-in-scene shot with no text is done well and cheaply by this model."},
+ {"id": "I03", "model": "nano-banana-2-1", "reason": "A minimal product-in-scene shot with no text is done well and cheaply by this model."},
+ {"id": "I44", "model": "gpt-image-2", "reason": "Identity-preserving generator keeps the avatar's face while including the product."},
+ {"id": "I23", "model": "gpt-image-2", "reason": "Identity-preserving generator keeps the avatar's face while including the detergent bottle."},
+ {"id": "I10", "model": "gpt-image-25-sunburst", "reason": "Precision tier is strong on exact headline and callout text and edits from a reference ad with product photo, cheaply."}
+]

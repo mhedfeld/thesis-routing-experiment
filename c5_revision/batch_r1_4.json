@@ -1,0 +1,134 @@
+[
+ {
+  "code": "G9419",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9419.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G2245",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2245.jpg",
+  "request": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G6705",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6705.jpg",
+  "request": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G1337",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1337.jpg",
+  "request": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G8673",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8673.jpg",
+  "request": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null
+ },
+ {
+  "code": "G5648",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5648.jpg",
+  "request": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G3480",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3480.jpg",
+  "request": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G1245",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1245.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"FRISCH RASIERT. GUT GEKÜHLT.\" Small line at the bottom exactly: \"Jetzt bei Mondo Casa\". No other brand names.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R3.jpg"
+ },
+ {
+  "code": "G6808",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6808.jpg",
+  "request": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G2188",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2188.jpg",
+  "request": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R4.jpg"
+ },
+ {
+  "code": "G7727",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7727.jpg",
+  "request": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null
+ },
+ {
+  "code": "G6340",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6340.jpg",
+  "request": "A hand picks up the spray bottle from a kitchen counter and turns it so the label faces the camera. The bottle must stay exactly as in its photo.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ }
+]

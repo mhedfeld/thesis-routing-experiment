@@ -1,0 +1,137 @@
+[
+ {
+  "id": "I29",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I31",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I38",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I27",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)"
+  ]
+ },
+ {
+  "id": "I35",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I37",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Typographic title card: cream background, large dark green text exactly: \"5 Tipps für frische Wäsche\", below it smaller exactly: \"Tipp 1: Weniger ist mehr\". Nothing else.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I32",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I33",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I47",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I44",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I26",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The after shave bottle on a white bathroom sink next to a shaving brush and a folded towel, clean daylight. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "I46",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+  "attached": [
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ }
+]

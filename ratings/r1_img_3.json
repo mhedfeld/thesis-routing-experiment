@@ -1,0 +1,16 @@
+[
+ {"code": "G3846", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Avatar and Proraso bottle match well in a mirror scene, but the over-the-shoulder figure and reflection geometry are slightly inconsistent."},
+ {"code": "G1318", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Clean mirror selfie with matching face, shirt and chains and an accurate Proraso bottle."},
+ {"code": "G5443", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Scene matches the brief, but the lower label area is filled with invented garbled text (SUPER-SCENINRTI)."},
+ {"code": "G9921", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Bright lemon kitchen scene, but the badge and lower label carry garbled lettering (FLACIONA SUTTODNERA, SUPER SCRNKRTI)."},
+ {"code": "G2141", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Good scene, but the lower label is invented and garbled (SUPRA SGIATORE, LIMONO di LIMONE)."},
+ {"code": "G6210", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Nice composition, but the Novita badge is missing and the lower label shows garbled text (SUPER SQUETITR)."},
+ {"code": "G6705", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Warm bathtub mood with steam, but the candle burns sticking out of a shortened cardboard box, which looks implausible."},
+ {"code": "G7358", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Cosy steamy bath scene with lit candle glass and accurate Felce Azzurra box."},
+ {"code": "G8876", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["Dein Zuhause, ein Hammam", "200 ml Duftöl", "Mit Duftstäbchen", "Original aus Italien"], "note": "Faithful layout recreation with exact text and an accurate product, no competitor branding."},
+ {"code": "G1026", "C1": 1, "C2": 1, "C3": null, "C4": 2, "C5": 0, "found_text": ["Dein Zuhause, ein Hammam", "SAVE 25%", "200 ml Duftöl", "Mit Duftstäbchen", "Original aus Italien"], "note": "Requested text is correct, but a leftover unrequested 'SAVE 25%' pill from the reference remains and the box label is garbled (DIPFUSORE DI PROPOMO)."},
+ {"code": "G5882", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean centred Proraso bottle and box on the reference's pink backdrop with a legible, accurate label."},
+ {"code": "G2705", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Composition fits, but label text is garbled (DOPOBARSA, eucalypte e menstale)."},
+ {"code": "G2935", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate diffuser and box at a three-quarter angle on a rustic wooden tray, label legible."},
+ {"code": "G8038", "C1": 1, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Product and tray are accurate, but the view is nearly frontal rather than three-quarter."}
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "I02",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I03",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ },
+ {
+  "id": "I04",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I05",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I11",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I12",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"DER DUFT, DER BLEIBT\". Small line at the bottom exactly: \"Erhältlich bei Mondo Casa\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I13",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I18",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The diffuser seen from a three-quarter angle on a wooden tray, packaging design unchanged, label legible. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ },
+ {
+  "id": "I19",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I21",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ }
+]

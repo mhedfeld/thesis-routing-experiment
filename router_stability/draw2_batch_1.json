@@ -1,0 +1,126 @@
+[
+ {
+  "id": "V06",
+  "medium": "video",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": 5,
+  "request": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I25",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I05",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I30",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I21",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I06",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)"
+  ]
+ },
+ {
+  "id": "I11",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Dein Zuhause, ein Hammam\". Three pill labels exactly: \"200 ml Duftöl\", \"Mit Duftstäbchen\", \"Original aus Italien\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I24",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I07",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I02",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I39",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The three products side by side on a bathroom shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+  "attached": [
+   "3 product photo(s): Proraso After Shave Lotion Gruen 400 ml; Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser); Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+[
+{"code":"G1318","C1":2,"C2":1,"C3":1,"C4":null,"C5":1,"found_text":[],"note":"Good mirror scene with bottle by face, but no hat and label text is smudged; identity plausible but not certain."},
+{"code":"G3846","C1":2,"C2":1,"C3":2,"C4":null,"C5":1,"found_text":[],"note":"Face and hat match avatar, bottle label wording garbled, odd mirror reflection of back of head."},
+{"code":"G5882","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Clean recreation with exact bottle and box, no competitor items or text."},
+{"code":"G2705","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Right composition but label wording is visibly garbled (DOPOBARSA, acualyste a manoalli)."},
+{"code":"G6789","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Der Fettlöser aus Italien","600 ml Sprühflasche","Zitronenduft","Für Küche & Haushalt"],"note":"All text exact, product label faithful, clean callouts."},
+{"code":"G7366","C1":2,"C2":1,"C3":null,"C4":2,"C5":0,"found_text":["Der Fettlöser aus Italien","Zitronenduft","600 ml Sprühflasche","Für Küche & Haushalt","£15-£12","Starter Set"],"note":"Competitor price badge left in and label altered (LIMONO di CLAUSHALE)."},
+{"code":"G9609","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Der Fettlöser aus Italien","600 ml Sprühflasche","Für Küche & Haushalt","Zitronenduft"],"note":"Exact text and faithful product, clean layout."},
+{"code":"G3222","C1":1,"C2":1,"C3":null,"C4":2,"C5":0,"found_text":["Der Fettlöser aus Italien","600 ml Sprühflasche","Zitronenduft","Für Küche & Haushalt"],"note":"Competitor sm: bottles and empty pink circle remain; product label altered with garbled text."},
+{"code":"G3480","C1":2,"C2":1,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Good utility room scene; small label text slightly garbled (DEANTOLOVRICEMENT)."},
+{"code":"G7596","C1":2,"C2":1,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Nice scene, bottle recognisable but footer wording misspelt."},
+{"code":"G2935","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Faithful box and bottle on wooden tray at three-quarter angle."},
+{"code":"G8038","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Packaging faithful and legible, tray present, props a bit busy but fine."},
+{"code":"G8442","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bright Mediterranean laundry room with clear empty wall space on the right."},
+{"code":"G1963","C1":1,"C2":null,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Right side holds a table and robe, with a visible vertical seam splitting the image."},
+{"code":"G6048","C1":1,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Clean bright room but the right side is taken by a large arched window and curtain."}
+]

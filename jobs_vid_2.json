@@ -1,0 +1,82 @@
+[
+ {
+  "code": "G2878",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "16:9",
+   "text": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+   "idempotency_key": "thesis-exp1-G2878",
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G6837",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "Bring the scene of the reference ad to life with my product: a hand presses the spray trigger once in a kitchen. Quiet ambient kitchen sound. The bottle must match its photo.",
+   "idempotency_key": "thesis-exp1-G6837",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1403898141212905"
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G8761",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "gemini-omni-flash-12",
+   "aspect_ratio": "9:16",
+   "text": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+   "idempotency_key": "thesis-exp1-G8761",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G8673",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+   "idempotency_key": "thesis-exp1-G8673",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ }
+]

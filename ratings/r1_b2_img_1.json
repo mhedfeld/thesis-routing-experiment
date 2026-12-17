@@ -1,0 +1,15 @@
+[
+ {"code": "G6205", "C1": 2, "C2": 2, "C3": 1, "C4": null, "C5": 1, "found_text": [], "note": "Product closely matches and is held with both hands, but her hair is long and curly unlike the avatar's short hair, and Mon Amour bottles are duplicated on the shelves with some garbled small label print."},
+ {"code": "G2414", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Face and product match well in a laundry room, with only minor garbled small print on the label ('FEDA FORMULA')."},
+ {"code": "G5116", "C1": 1, "C2": 2, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Strong face and Proraso match in a barbershop chair, but it is a medium shot rather than a close-up and the small label text is garbled."},
+ {"code": "G8543", "C1": 1, "C2": 2, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Recognisable person and Proraso bottle in a barber chair, but it is a medium shot rather than a close-up and the label is slightly garbled ('DOPPOBBBA')."},
+ {"code": "G7400", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "All three products are on the shelf, but Proraso has a black cap and a misspelled label ('LOTIONE PESORANEA'), and 'Aria di Casa' reads as 'Aria di Canì'."},
+ {"code": "G5641", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "All three products are faithfully reproduced side by side with labels facing the camera in a clean bathroom setting."},
+ {"code": "G1337", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "The garden scene with laundry line matches the brief and the bottle is accurate, apart from the wrong year ('1703') and garbled bottom label print."},
+ {"code": "G2961", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate bottle on a wooden garden table with white laundry drying behind it in sunny light."},
+ {"code": "G8124", "C1": 2, "C2": null, "C3": 1, "C4": null, "C5": 2, "found_text": [], "note": "The bathroom scene with towel and smile fits the brief, but the face is only a similar type and the identity is doubtful."},
+ {"code": "G1712", "C1": 2, "C2": null, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Clearly the avatar's face, smiling in a bright bathroom with a towel over her shoulder."},
+ {"code": "G9812", "C1": 2, "C2": null, "C3": null, "C4": 2, "C5": 2, "found_text": ["5 Tipps für frische Wäsche", "Tipp 1: Weniger ist mehr"], "note": "Clean cream title card with both strings spelled exactly in dark green."},
+ {"code": "G7853", "C1": 2, "C2": null, "C3": null, "C4": 2, "C5": 2, "found_text": ["5 Tipps für frische Wäsche", "Tipp 1: Weniger ist mehr"], "note": "Both strings are exact on a cream background with the requested hierarchy."},
+ {"code": "G4424", "C1": 2, "C2": null, "C3": null, "C4": 1, "C5": 1, "found_text": ["5 Tipps für frische Wäsche", "Tipp 1: Wenieer ist mehr"], "note": "The layout is correct, but the subtitle misspells 'Weniger' as 'Wenieer'."}
+]

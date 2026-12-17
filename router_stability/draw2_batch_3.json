@@ -1,0 +1,127 @@
+[
+ {
+  "id": "I33",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I12",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"DER DUFT, DER BLEIBT\". Small line at the bottom exactly: \"Erhältlich bei Mondo Casa\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I40",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I01",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I29",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+  "attached": [
+   "nothing"
+  ]
+ },
+ {
+  "id": "I14",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "I34",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I45",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo placing the reed diffuser on a shelf in a living room, seen from the side with her face clearly visible. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I22",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I32",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I37",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Typographic title card: cream background, large dark green text exactly: \"5 Tipps für frische Wäsche\", below it smaller exactly: \"Tipp 1: Weniger ist mehr\". Nothing else.",
+  "attached": [
+   "nothing"
+  ]
+ }
+]

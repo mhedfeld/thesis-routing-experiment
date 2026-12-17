@@ -1,0 +1,128 @@
+[
+ {
+  "id": "I38",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "attached": [
+   "1 product photo(s): Mon Amour Weichspueler Blu 3 l (fabric softener bottle)"
+  ]
+ },
+ {
+  "id": "I17",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the scene of the reference ad: a hand holding my product in the same kind of kitchen setting. My product must match its photo exactly. No text in the image.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I09",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml"
+  ]
+ },
+ {
+  "id": "I19",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I42",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "The spray bottle seen slightly from below against a plain pale yellow background; bottle shape, trigger and label exactly as in the photo, label legible. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I28",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ },
+ {
+  "id": "I46",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+  "attached": [
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "V04",
+  "medium": "video",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": 5,
+  "request": "[Avatar] in a bathroom splashes after shave on his cheeks, looks at the camera and says in English: \"Fresh. Every single morning.\" Clear speech with lip sync.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ },
+ {
+  "id": "I15",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "Both products side by side on a white shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+  "attached": [
+   "2 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle); Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)"
+  ]
+ },
+ {
+  "id": "I48",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I47",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "avatar photo of a person: Ademola (man)"
+  ]
+ }
+]

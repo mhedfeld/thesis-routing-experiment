@@ -1,0 +1,174 @@
+[
+ {
+  "code": "G8038",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "The diffuser seen from a three-quarter angle on a wooden tray, packaging design unchanged, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp1-G8038",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9445",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+   "idempotency_key": "thesis-exp1-G9445"
+  }
+ },
+ {
+  "code": "G3481",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G3481",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G7366",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G7366",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2705",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+   "idempotency_key": "thesis-exp1-G2705",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:1099124149676311"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3706",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Story ad for the detergent. Headline exactly: \"Frische wie in Italien\". Round badge exactly: \"32 Wäschen\". Small line exactly: \"Für Weißes & Buntes\". Blue and white, the bottle large in the centre.",
+   "idempotency_key": "thesis-exp1-G3706",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5443",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5443",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4350",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G4350",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3222",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G3222",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ }
+]

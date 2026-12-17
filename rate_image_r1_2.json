@@ -1,0 +1,284 @@
+[
+ {
+  "code": "G8731",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8731.jpg",
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7568",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7568.jpg",
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G8233",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8233.jpg",
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7216",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7216.jpg",
+  "request": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2245",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2245.jpg",
+  "request": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+  "expected_text": [
+   "Der Klassiker vom Barbier",
+   "Mit Eukalyptus & Menthol",
+   "400 ml Barbiergröße"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5388",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5388.jpg",
+  "request": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+  "expected_text": [
+   "Der Klassiker vom Barbier",
+   "Mit Eukalyptus & Menthol",
+   "400 ml Barbiergröße"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G3706",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3706.jpg",
+  "request": "Story ad for the detergent. Headline exactly: \"Frische wie in Italien\". Round badge exactly: \"32 Wäschen\". Small line exactly: \"Für Weißes & Buntes\". Blue and white, the bottle large in the centre.",
+  "expected_text": [
+   "Frische wie in Italien",
+   "32 Wäschen",
+   "Für Weißes & Buntes"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4329",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4329.jpg",
+  "request": "Story ad for the detergent. Headline exactly: \"Frische wie in Italien\". Round badge exactly: \"32 Wäschen\". Small line exactly: \"Für Weißes & Buntes\". Blue and white, the bottle large in the centre.",
+  "expected_text": [
+   "Frische wie in Italien",
+   "32 Wäschen",
+   "Für Weißes & Buntes"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G3222",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3222.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+  "expected_text": [
+   "Der Fettlöser aus Italien",
+   "600 ml Sprühflasche",
+   "Zitronenduft",
+   "Für Küche & Haushalt"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg",
+  "note": null
+ },
+ {
+  "code": "G9609",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9609.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+  "expected_text": [
+   "Der Fettlöser aus Italien",
+   "600 ml Sprühflasche",
+   "Zitronenduft",
+   "Für Küche & Haushalt"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg",
+  "note": null
+ },
+ {
+  "code": "G7366",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7366.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+  "expected_text": [
+   "Der Fettlöser aus Italien",
+   "600 ml Sprühflasche",
+   "Zitronenduft",
+   "Für Küche & Haushalt"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg",
+  "note": null
+ },
+ {
+  "code": "G6789",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6789.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+  "expected_text": [
+   "Der Fettlöser aus Italien",
+   "600 ml Sprühflasche",
+   "Zitronenduft",
+   "Für Küche & Haushalt"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg",
+  "note": null
+ },
+ {
+  "code": "G4350",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4350.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7522",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7522.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9316",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9316.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6083",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6083.jpg",
+  "request": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+  "expected_text": [
+   "Fett weg. Zitrone da.",
+   "Jetzt entdecken"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5512",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5512.jpg",
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4272",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4272.jpg",
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ }
+]

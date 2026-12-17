@@ -1,0 +1,207 @@
+[
+ {
+  "code": "G4219",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4219.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9409",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9409.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9908",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9908.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9419",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9419.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1880",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1880.jpg",
+  "request": "The man from the avatar photo in a laundry room lifting a fresh towel to his face, the detergent bottle on the washing machine. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1426",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1426.jpg",
+  "request": "The man from the avatar photo in a laundry room lifting a fresh towel to his face, the detergent bottle on the washing machine. His face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G8639",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8639.jpg",
+  "request": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9188",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9188.jpg",
+  "request": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6258",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6258.jpg",
+  "request": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G5381",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5381.jpg",
+  "request": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+  "expected_text": [
+   "Original aus Italien",
+   "mondo-casa.de"
+  ],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4037",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4037.jpg",
+  "request": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+  "expected_text": [
+   "Original aus Italien",
+   "mondo-casa.de"
+  ],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9445",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9445.jpg",
+  "request": "Typographic end card: dark blue background, large white text exactly: \"Original aus Italien\", below it smaller exactly: \"mondo-casa.de\". Nothing else.",
+  "expected_text": [
+   "Original aus Italien",
+   "mondo-casa.de"
+  ],
+  "product_photos": [],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7596",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7596.jpg",
+  "request": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G3480",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3480.jpg",
+  "request": "The detergent bottle standing on top of a washing machine in a tidy utility room, natural light. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1497",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1497.jpg",
+  "request": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G3481",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3481.jpg",
+  "request": "The woman from the avatar photo relaxing on a sofa, the lit candle on the table in front of her. Her face must match the avatar. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ }
+]

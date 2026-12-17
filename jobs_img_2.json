@@ -1,0 +1,162 @@
+[
+ {
+  "code": "G3846",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G3846",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G8233",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G8233",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G5388",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "Ad for the after shave. Headline exactly: \"Der Klassiker vom Barbier\". Subline exactly: \"Mit Eukalyptus & Menthol\". Small tag exactly: \"400 ml Barbiergröße\". Dark green barbershop look.",
+   "idempotency_key": "thesis-exp1-G5388",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G7568",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The woman from the avatar photo holding the spray bottle in a bright kitchen, smiling at the camera, like a customer's phone photo. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G7568",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G4765",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"DER DUFT, DER BLEIBT\". Small line at the bottom exactly: \"Erhältlich bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp1-G4765",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6083",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G6083",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6048",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "16:9",
+   "text": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp1-G6048"
+  }
+ },
+ {
+  "code": "G7358",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+   "idempotency_key": "thesis-exp1-G7358",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8442",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "Background plate: an empty bright Mediterranean laundry room with white linen and window light, free space on the right side for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp1-G8442"
+  }
+ }
+]

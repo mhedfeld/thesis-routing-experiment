@@ -1,0 +1,22 @@
+[
+{"code":"G9817","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Woman in profile setting box and diffuser on shelf, product and face match."},
+{"code":"G3789","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Good product and person match, though she faces the camera rather than being seen from the side."},
+{"code":"G3235","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Side view is right but the bottle label wording is slightly garbled and the box is missing."},
+{"code":"G6258","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Clean flat lay with empty centre as requested."},
+{"code":"G1622","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Clean flat lay with empty centre as requested."},
+{"code":"G9188","C1":2,"C2":null,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Matches the brief but a visible translucent disc sits in the centre."},
+{"code":"G8639","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Clean flat lay with empty centre as requested."},
+{"code":"G1426","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Scene and face good, bottle label text visibly garbled."},
+{"code":"G1999","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Faithful bottle and person in a convincing laundry room."},
+{"code":"G1880","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Faithful bottle and person, blue towel instead of white is fine."},
+{"code":"G4018","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Selfie-style pose with accurate bottle and face."},
+{"code":"G7965","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Natural kitchen selfie with accurate bottle and face."},
+{"code":"G2324","C1":1,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Label has garbled added text and he points away from the bottle."},
+{"code":"G7539","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Label shows extra invented wording and rounder bottle shape."},
+{"code":"G4229","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Accurate bottle and face, requested pose."},
+{"code":"G2478","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Hands holding accurate bottle in a close recreation of the reference scene."},
+{"code":"G9968","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Bottle is squatter than the real one and a leftover blue glow shows on the wall."},
+{"code":"G4765","C1":1,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["DER DUFT, DER BLEIBT","Erhältlich bei Mondo Casa"],"note":"Text exact and product faithful, but hand and lemons of the reference layout are replaced by a shelf scene."},
+{"code":"G1379","C1":2,"C2":1,"C3":null,"C4":2,"C5":1,"found_text":["DER DUFT, DER BLEIBT","Erhältlich bei Mondo Casa"],"note":"Layout and text exact, box label slightly off and a stray ghost text edge at the box top."},
+{"code":"G4908","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Accurate bottle on washing machine in a tidy bright room."}
+]

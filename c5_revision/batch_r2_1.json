@@ -1,0 +1,134 @@
+[
+ {
+  "code": "G2881",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2881.jpg",
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G2188",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2188.jpg",
+  "request": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R4.jpg"
+ },
+ {
+  "code": "G9327",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9327.jpg",
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G4217",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4217.jpg",
+  "request": "Recreate the staging and lighting of the reference ad with my product as the single hero. Keep my bottle's shape, colours and label exactly. No text in the image.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R4.jpg"
+ },
+ {
+  "code": "G2705",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2705.jpg",
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Label unchanged and legible. No text in the image.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R6.jpg"
+ },
+ {
+  "code": "G1383",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1383.jpg",
+  "request": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G3222",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3222.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Der Fettlöser aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"600 ml Sprühflasche\", \"Zitronenduft\", \"Für Küche & Haushalt\". No other brand names.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg"
+ },
+ {
+  "code": "G6578",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6578.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg"
+ },
+ {
+  "code": "G4329",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4329.jpg",
+  "request": "Story ad for the detergent. Headline exactly: \"Frische wie in Italien\". Round badge exactly: \"32 Wäschen\". Small line exactly: \"Für Weißes & Buntes\". Blue and white, the bottle large in the centre.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G8673",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8673.jpg",
+  "request": "[Avatar] looks into the camera in a kitchen and says in German: \"Ein Sprüher, und das Fett ist weg.\" Then sprays the stovetop once. Clear speech with lip sync.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null
+ },
+ {
+  "code": "G9908",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9908.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G9409",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9409.jpg",
+  "request": "Close-up product shot of the bottle on a barber's counter. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ }
+]

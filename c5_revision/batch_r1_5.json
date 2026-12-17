@@ -1,0 +1,135 @@
+[
+ {
+  "code": "G9987",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9987.jpg",
+  "request": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null
+ },
+ {
+  "code": "G2591",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2591.jpg",
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Packaging unchanged and label legible. No text in the image.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R6.jpg"
+ },
+ {
+  "code": "G5455",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5455.jpg",
+  "request": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G3846",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G3846.jpg",
+  "request": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P3.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null
+ },
+ {
+  "code": "G2965",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2965.jpg",
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G6210",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6210.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G8761",
+  "medium": "video",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8761.jpg",
+  "request": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G2846",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2846.jpg",
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R1.jpg"
+ },
+ {
+  "code": "G2141",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2141.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G7539",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7539.jpg",
+  "request": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A2.jpg",
+  "reference_ad": null
+ },
+ {
+  "code": "G5823",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G5823.jpg",
+  "request": "Both products side by side on a white shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg",
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P2.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ },
+ {
+  "code": "G9921",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9921.jpg",
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null
+ }
+]

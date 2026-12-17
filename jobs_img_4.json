@@ -1,0 +1,162 @@
+[
+ {
+  "code": "G9316",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G9316",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1318",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in front of a bathroom mirror after shaving, holding the bottle next to his face. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G1318",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G7522",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the spray. Large headline exactly: \"Fett weg. Zitrone da.\" Button at the bottom exactly: \"Jetzt entdecken\". Fresh yellow and white look, the bottle as hero.",
+   "idempotency_key": "thesis-exp1-G7522",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G8639",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Top-view flat lay of lemons, lavender sprigs and folded white cotton towels on pale blue tiles, with an empty area in the centre for a packshot. No product, no text.",
+   "idempotency_key": "thesis-exp1-G8639"
+  }
+ },
+ {
+  "code": "G6705",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "The scented candle burning on the edge of a bathtub in the evening, warm cosy light, soft steam. No text overlay.",
+   "idempotency_key": "thesis-exp1-G6705",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5512",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Full-body shot of the man from the avatar photo cleaning a stovetop with the spray in a home kitchen. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5512",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G5017",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+   "idempotency_key": "thesis-exp1-G5017",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2935",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The diffuser seen from a three-quarter angle on a wooden tray, packaging design unchanged, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp1-G2935",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6210",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+   "idempotency_key": "thesis-exp1-G6210",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ }
+]

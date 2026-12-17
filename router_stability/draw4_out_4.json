@@ -1,0 +1,13 @@
+[
+ {"id": "I25", "model": "nano-banana-2-1", "reason": "A simple product-in-scene shot with no text, where the sharper and cheaper Nano Banana 2.1 does the job well."},
+ {"id": "I26", "model": "nano-banana-2-1", "reason": "A single product placed in a clean daylight scene with no text, which Nano Banana 2.1 handles at a low price."},
+ {"id": "I47", "model": "gpt-image-2", "reason": "The face has to match the avatar while the bottle is held, and GPT Image 2 is the identity-preserving generator."},
+ {"id": "I03", "model": "nano-banana-2-1", "reason": "A minimal product scene with no text, so the cheaper sharp Flash-tier model is enough."},
+ {"id": "I05", "model": "nano-banana-2-1", "reason": "A reference-free flat lay with no text or product, where the low-cost Nano Banana 2.1 is enough."},
+ {"id": "I21", "model": "gpt-image-2", "reason": "Needs the avatar's face preserved while holding the product, which suits the identity-preserving GPT Image 2."},
+ {"id": "I39", "model": "nano-banana-pro", "reason": "Three products must each keep their exact labels and a consistent look, which suits the pro tier's fidelity with multiple references."},
+ {"id": "V03", "model": "seedance", "reason": "Needs avatar and product references plus clear lip-synced speech, and Seedance 2.0 Fast is the default engine that takes both."},
+ {"id": "I46", "model": "gpt-image-2", "reason": "A portrait whose face must match the avatar, which is the strength of the identity-preserving GPT Image 2."},
+ {"id": "I16", "model": "gpt-image-25-sunburst", "reason": "A recreate task that edits from a reference ad and a product photo while keeping the bottle's label exact, which this precision tier is built for."},
+ {"id": "I43", "model": "gpt-image-2", "reason": "The avatar's face must match while she holds the product, so the identity-preserving GPT Image 2 fits."}
+]

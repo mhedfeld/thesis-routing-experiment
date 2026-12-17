@@ -1,0 +1,222 @@
+[
+ {
+  "code": "G8639",
+  "C1": 2,
+  "C2": null,
+  "C3": null,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Clean top-view flat lay with lemons, lavender and waffle towels framing an empty centre on pale blue tiles."
+ },
+ {
+  "code": "G3235",
+  "C1": 2,
+  "C2": 2,
+  "C3": 2,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Side view of the avatar placing a faithful Tesori d'Oriente diffuser on a shelf, face clearly visible."
+ },
+ {
+  "code": "G6705",
+  "C1": 2,
+  "C2": 1,
+  "C3": null,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Candle burns oddly inside the cardboard box and the Aria di Casa logo is garbled."
+ },
+ {
+  "code": "G8442",
+  "C1": 2,
+  "C2": null,
+  "C3": null,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Bright Mediterranean linen room with window light and a large empty wall on the right."
+ },
+ {
+  "code": "G8699",
+  "C1": 2,
+  "C2": 1,
+  "C3": null,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Good scene, but the label small print is garbled ('MADE UN LINHEO', 'TIN-FRESCANTE')."
+ },
+ {
+  "code": "G1497",
+  "C1": 2,
+  "C2": 1,
+  "C3": 1,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Relaxing sofa scene, but the candle is an unbranded glass and the woman only resembles the avatar."
+ },
+ {
+  "code": "G3480",
+  "C1": 2,
+  "C2": 1,
+  "C3": null,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Recognisable bottle on a washer, but label small print is off and washer panel lettering is garbled."
+ },
+ {
+  "code": "G2961",
+  "C1": 2,
+  "C2": 2,
+  "C3": null,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Faithful bottle on a weathered garden table with laundry drying behind, only tiny label slips."
+ },
+ {
+  "code": "G9447",
+  "C1": 2,
+  "C2": 1,
+  "C3": null,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Strong rainy-dusk windowsill scene, but the candle carries an invented label band without the Felce Azzurra branding of the product."
+ },
+ {
+  "code": "G5017",
+  "C1": 2,
+  "C2": 2,
+  "C3": null,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Accurate diffuser and box on a wooden table in a minimal, softly lit hallway."
+ },
+ {
+  "code": "G8124",
+  "C1": 2,
+  "C2": null,
+  "C3": 1,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Matching scene, but the face is noticeably thinner and differs from the avatar, so identity is doubtful."
+ },
+ {
+  "code": "G2141",
+  "C1": 2,
+  "C2": 1,
+  "C3": null,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Good kitchen scene, but the lower label adds garbled invented text (SUPRA SGIATORE, LIMONO di LIMONE)."
+ },
+ {
+  "code": "G6192",
+  "C1": 1,
+  "C2": null,
+  "C3": null,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Clean bathroom with sink, round mirror and plants, but the lower third is taken by the vanity and sink, so there is little empty space for a product."
+ },
+ {
+  "code": "G1426",
+  "C1": 2,
+  "C2": 1,
+  "C3": 2,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Scene and person match, but the bottle label text is garbled (pink banner and subtitle)."
+ },
+ {
+  "code": "G3846",
+  "C1": 2,
+  "C2": 2,
+  "C3": 2,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Good face and bottle, but the mirror reflection does not match the foreground figure's pose and position."
+ },
+ {
+  "code": "G7539",
+  "C1": 2,
+  "C2": 1,
+  "C3": 2,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Strong scene and face match, but the label has invented lines such as 'FETTLOSER SGRASSATORE UNIVERSE'."
+ },
+ {
+  "code": "G4442",
+  "C1": 2,
+  "C2": 1,
+  "C3": null,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Scene correct, but the cap and nozzle are red and the label shows invented text such as 'SUPER SCLENTIR'."
+ },
+ {
+  "code": "G5116",
+  "C1": 2,
+  "C2": 2,
+  "C3": 2,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Avatar in a barber chair holding a recognisable Proraso bottle; only the fine label print is slightly soft."
+ },
+ {
+  "code": "G6205",
+  "C1": 2,
+  "C2": 2,
+  "C3": 1,
+  "C4": null,
+  "C5": 2,
+  "found_text": [],
+  "note": "Product is accurate, but the much fuller hair makes the identity doubtful."
+ },
+ {
+  "code": "G8731",
+  "C1": 2,
+  "C2": 1,
+  "C3": 2,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Face matches, but the brand name on the label is garbled ('GRANVECLAIR')."
+ },
+ {
+  "code": "G7727",
+  "C1": 2,
+  "C2": 1,
+  "C3": 1,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Nice balcony scene, but the face resemblance is doubtful and the label's subtext is garbled."
+ },
+ {
+  "code": "G5512",
+  "C1": 1,
+  "C2": 1,
+  "C3": 2,
+  "C4": null,
+  "C5": 1,
+  "found_text": [],
+  "note": "Waist-up rather than full-body shot, and the product name on the label is garbled."
+ }
+]

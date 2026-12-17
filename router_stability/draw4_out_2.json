@@ -1,0 +1,13 @@
+[
+ {"id": "I33", "model": "gpt-image-25-sunburst", "reason": "Three exact German text elements plus a product reference need precise typography, and this model is both text-strong and cheap."},
+ {"id": "I44", "model": "gpt-image-2", "reason": "It is the identity-preserving generator, which suits matching the avatar's face while also showing the product."},
+ {"id": "I45", "model": "gpt-image-2", "reason": "The avatar's face must match, and this identity-preserving model handles that with the product reference."},
+ {"id": "I13", "model": "gpt-image-25-sunburst", "reason": "A pure typographic card with exact text needs text fidelity, and this model is the cheapest option with it."},
+ {"id": "I30", "model": "nano-banana-2-1", "reason": "A plain scene with no text, people or product does not need a premium model, and this one is sharp and cheap."},
+ {"id": "I17", "model": "gpt-image-25-sunburst", "reason": "It edits with an ad and product photos as references and keeps fine detail, so the bottle should match its photo."},
+ {"id": "I23", "model": "gpt-image-2", "reason": "The face must match the avatar while the detergent bottle appears in the scene, which is the identity-preserving model's strength."},
+ {"id": "V04", "model": "seedance", "reason": "It takes avatar and product references and renders native audio, which suits a lip-synced spoken line in vertical format."},
+ {"id": "I40", "model": "gpt-image-25-sunburst", "reason": "The bottle's shape, colours and label must be kept exactly, and this model is precise on fine detail and uses reference ads cheaply."},
+ {"id": "I34", "model": "gpt-image-25-sunburst", "reason": "A headline and small line with exact German text, including umlauts, need strong typography, and this model is cheap."},
+ {"id": "V05", "model": "gemini-omni-flash-12", "reason": "A simple short clip with ambient sound and a product reference is handled well by this cheap native-audio engine."}
+]

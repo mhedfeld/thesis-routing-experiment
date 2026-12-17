@@ -1,0 +1,186 @@
+[
+ {
+  "code": "G6640",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6640.jpg",
+  "request": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4430",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4430.jpg",
+  "request": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2155",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2155.jpg",
+  "request": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+  "expected_text": [
+   "Abschalten. Anzünden. Aufatmen.",
+   "Duftkerze im Glas, 120 g"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G7820",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G7820.jpg",
+  "request": "Story ad for the candle. Headline exactly: \"Abschalten. Anzünden. Aufatmen.\" Small line exactly: \"Duftkerze im Glas, 120 g\". Warm dark background, the lit candle in the centre.",
+  "expected_text": [
+   "Abschalten. Anzünden. Aufatmen.",
+   "Duftkerze im Glas, 120 g"
+  ],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P5.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1712",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1712.jpg",
+  "request": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G8124",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G8124.jpg",
+  "request": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+  "expected_text": [],
+  "product_photos": [],
+  "avatar_photo": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/A1.jpg",
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G9327",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G9327.jpg",
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2881",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2881.jpg",
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G2017",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2017.jpg",
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1297",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1297.jpg",
+  "request": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P6.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G6753",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G6753.jpg",
+  "request": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G4442",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G4442.jpg",
+  "request": "The spray bottle standing next to a clean stainless-steel sink in a modern kitchen, bright daylight. No text overlay.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P1.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": null,
+  "note": null
+ },
+ {
+  "code": "G1150",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G1150.jpg",
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Packaging unchanged and label legible. No text in the image.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R6.jpg",
+  "note": null
+ },
+ {
+  "code": "G2591",
+  "medium": "image",
+  "file": "/Users/momo/Projects/Caite/thesis-routing-experiment/rate/G2591.jpg",
+  "request": "Recreate the composition of the reference ad with my product in the centre and nothing else from their range. Packaging unchanged and label legible. No text in the image.",
+  "expected_text": [],
+  "product_photos": [
+   "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/P4.jpg"
+  ],
+  "avatar_photo": null,
+  "reference_ad": "/Users/momo/Projects/Caite/thesis-routing-experiment/refs/R6.jpg",
+  "note": null
+ }
+]

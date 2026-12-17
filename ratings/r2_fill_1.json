@@ -1,0 +1,20 @@
+[
+{"code":"G6205","C1":2,"C2":1,"C3":1,"C4":null,"C5":1,"found_text":[],"note":"Curly hair makes identity doubtful, label slightly garbled, extra Mon Amour bottles in the background."},
+{"code":"G2414","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Face matches well; label wording at top is slightly garbled."},
+{"code":"G7666","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Face and bottle both match closely in a clean laundry room."},
+{"code":"G5904","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Same woman, candle and box match the product photo."},
+{"code":"G3481","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Box is right but the candle glass is grey and translucent instead of dark blue."},
+{"code":"G1497","C1":2,"C2":2,"C3":1,"C4":null,"C5":2,"found_text":[],"note":"Candle matches but the woman, with eyes closed and no glasses, is only doubtfully the avatar."},
+{"code":"G2868","C1":2,"C2":null,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bright bathroom with sink, round mirror and plants, empty marble foreground, no product or text."},
+{"code":"G5388","C1":2,"C2":2,"C3":null,"C4":2,"C5":1,"found_text":["Der Klassiker vom Barbier","Mit Eukalyptus & Menthol","400 ml Barbiergröße"],"note":"All text exact and product faithful; unrequested BARBIER sign in the background."},
+{"code":"G2245","C1":2,"C2":1,"C3":null,"C4":2,"C5":2,"found_text":["Der Klassiker vom Barbier","Mit Eukalyptus & Menthol","400 ml Barbiergröße"],"note":"Text exact; product label wording is visibly garbled."},
+{"code":"G8731","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Face matches; bottle is shorter with a yellow base and a misspelled brand name."},
+{"code":"G7216","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Face matches; bottle is shorter with a blank patch on the label."},
+{"code":"G3703","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Good face match and a recognisable Chanteclair bottle."},
+{"code":"G7568","C1":2,"C2":1,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Face matches; label has invented extra wording such as FETTLÖSER di LIMONE."},
+{"code":"G8233","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Face and bottle both match, only the small sticker print is soft."},
+{"code":"G7853","C1":2,"C2":null,"C3":null,"C4":2,"C5":2,"found_text":["5 Tipps für frische Wäsche","Tipp 1: Weniger ist mehr"],"note":"Exact text on cream with dark green lettering."},
+{"code":"G4424","C1":2,"C2":null,"C3":null,"C4":0,"C5":2,"found_text":["5 Tipps für frische Wäsche","Tipp 1: Wenieer ist mehr"],"note":"Subline is misspelled as Wenieer."},
+{"code":"G9812","C1":2,"C2":null,"C3":null,"C4":2,"C5":2,"found_text":["5 Tipps für frische Wäsche","Tipp 1: Weniger ist mehr"],"note":"Exact text, clean cream card."},
+{"code":"G2731","C1":2,"C2":null,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Smiling woman with towel in a bright bathroom, no product or text."}
+]

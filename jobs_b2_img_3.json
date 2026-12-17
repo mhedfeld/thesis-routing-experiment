@@ -1,0 +1,192 @@
+[
+ {
+  "code": "G1245",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"FRISCH RASIERT. GUT GEKÜHLT.\" Small line at the bottom exactly: \"Jetzt bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G1245",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G7965",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "9:16",
+   "text": "The man from the avatar photo in a kitchen holding the spray bottle up next to his face and pointing at it, like a still from a creator's selfie video. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G7965",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G9447",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9447",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4127",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"FRISCH RASIERT. GUT GEKÜHLT.\" Small line at the bottom exactly: \"Jetzt bei Mondo Casa\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G4127",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:4458188687844095"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G7400",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "The three products side by side on a bathroom shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+   "idempotency_key": "thesis-exp2-G7400",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    },
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    },
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5116",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Close-up of the man from the avatar photo sitting in a barbershop chair, holding the after shave bottle, looking at the camera. His face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5116",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ]
+  }
+ },
+ {
+  "code": "G2017",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2017",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5686",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5686",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1590",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "1:1",
+   "text": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+   "idempotency_key": "thesis-exp2-G1590",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ]
+  }
+ }
+]

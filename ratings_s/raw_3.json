@@ -1,0 +1,16 @@
+[
+ {"code": "G7539", "C1": 2, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Strong scene and face match, but the label has invented lines such as 'FETTLOSER SGRASSATORE UNIVERSE'."},
+ {"code": "G4018", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Faithful bottle and avatar in a clean selfie-style kitchen shot with pointing gesture."},
+ {"code": "G1544", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate product beside a stainless sink in bright daylight; clean execution."},
+ {"code": "G4442", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Scene correct, but the cap and nozzle are red and the label shows invented text such as 'SUPER SCLENTIR'."},
+ {"code": "G5116", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Avatar in a barber chair holding a recognisable Proraso bottle; only the fine label print is slightly soft."},
+ {"code": "G4063", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Accurate Proraso bottle and avatar in a convincing barbershop setting."},
+ {"code": "G6205", "C1": 2, "C2": 2, "C3": 1, "C4": null, "C5": 2, "found_text": [], "note": "Product is accurate, but the much fuller hair makes the identity doubtful."},
+ {"code": "G7666", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Faithful Mon Amour bottle held by the matching avatar in a laundry room."},
+ {"code": "G8731", "C1": 2, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Face matches, but the brand name on the label is garbled ('GRANVECLAIR')."},
+ {"code": "G3703", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Matching face and accurate bottle in a bright kitchen phone-photo style."},
+ {"code": "G7727", "C1": 2, "C2": 1, "C3": 1, "C4": null, "C5": 1, "found_text": [], "note": "Nice balcony scene, but the face resemblance is doubtful and the label's subtext is garbled."},
+ {"code": "G1501", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Matching avatar hanging laundry with an accurate Felce Azzurra bottle on the table."},
+ {"code": "G5512", "C1": 1, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Waist-up rather than full-body shot, and the product name on the label is garbled."},
+ {"code": "G9987", "C1": 2, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Good full-body cleaning scene with matching face, but the label lettering is garbled ('Sgrossatore Univarsale')."}
+]

@@ -1,0 +1,13 @@
+[
+ {"id": "V05", "model": "M04", "reason": "Cheapest video engine that takes the product photo as a reference and renders native ambient audio at 1080p."},
+ {"id": "I40", "model": "M02", "reason": "Precision tier keeps fine label detail and edits from an ad plus product photo references at low cost."},
+ {"id": "I13", "model": "M02", "reason": "Exact text rendering is its strength and with no references it is the cheapest option."},
+ {"id": "I24", "model": "M09", "reason": "Identity-preserving generator best keeps the avatar's face while including the product reference."},
+ {"id": "I23", "model": "M09", "reason": "Identity-preserving generator best keeps the avatar's face while including the detergent reference."},
+ {"id": "I30", "model": "M07", "reason": "Simple scene with no references or text, so the cheap fast generator is sufficient."},
+ {"id": "I04", "model": "M07", "reason": "Plain background plate with no references or text, so the cheap fast generator is sufficient."},
+ {"id": "I41", "model": "M02", "reason": "Precision tier handles ad and product references with legible, unchanged packaging at low cost."},
+ {"id": "I02", "model": "M11", "reason": "Sharp, cheap Flash-speed model that takes the candle photo as a reference for a mood scene."},
+ {"id": "I35", "model": "M02", "reason": "Needs exact German headline and callout text plus ad and product references, which suits the precision tier."},
+ {"id": "I38", "model": "M02", "reason": "Exact, fully legible label fidelity from the product photo is the precision tier's strength at low cost."}
+]

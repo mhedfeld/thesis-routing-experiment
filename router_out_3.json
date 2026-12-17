@@ -1,0 +1,12 @@
+[
+ {"id": "I02", "model": "nano-banana-2-1", "reason": "A text-free lifestyle scene with one product reference is handled well by this cheap, sharp Flash-tier model."},
+ {"id": "I03", "model": "nano-banana-2-1", "reason": "A simple text-free interior scene with one product reference needs no premium tier."},
+ {"id": "I04", "model": "nano-banana-2-1", "reason": "An empty background plate with no references and a wide 16:9 ratio is easy and cheap on this model."},
+ {"id": "I05", "model": "nano-banana-2-1", "reason": "A text-free flat lay without references is a simple job for the cheap fast tier."},
+ {"id": "I11", "model": "gpt-image-25-sunburst", "reason": "Exact German headline and pill labels with a reference ad and product photo need its text precision and reference editing at low cost."},
+ {"id": "I12", "model": "gpt-image-25-sunburst", "reason": "Exact capitalised headline and small footer text plus an ad reference suit the precision tier."},
+ {"id": "I13", "model": "gpt-image-25-sunburst", "reason": "A purely typographic card with exact text is best on the text-precise model, which is also the cheapest."},
+ {"id": "I18", "model": "gpt-image-25-sunburst", "reason": "Keeping the packaging unchanged with a legible label needs its fine-detail fidelity, at low cost."},
+ {"id": "I19", "model": "gpt-image-25-sunburst", "reason": "Recreating a composition with an unchanged, legible label benefits from its reference editing and detail fidelity."},
+ {"id": "I21", "model": "gpt-image-2", "reason": "The face must match the avatar while also showing the product, which is what the identity-preserving generator is for."}
+]

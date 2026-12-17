@@ -1,0 +1,77 @@
+[
+ {
+  "code": "G6340",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "A hand picks up the spray bottle from a kitchen counter and turns it so the label faces the camera. The bottle must stay exactly as in its photo.",
+   "idempotency_key": "thesis-exp1-G6340",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G2965",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "Slow push-in on the candle flame flickering beside a bathtub, steam rising. No people, no dialogue.",
+   "idempotency_key": "thesis-exp1-G2965",
+   "products": [
+    {
+     "product_id": "01a1ee7d-2159-7965-aed7-e44cde350842",
+     "image_asset_ids": [
+      "01a1ee7d-1415-710e-8d85-050e0dd169ce"
+     ]
+    }
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G1924",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "gemini-omni-flash-12",
+   "aspect_ratio": "16:9",
+   "text": "B-roll: white linen sheets moving on a clothesline in the Italian sun. Sound of wind and cicadas. No people, no product.",
+   "idempotency_key": "thesis-exp1-G1924",
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ },
+ {
+  "code": "G2634",
+  "tool": "generate_playground_video",
+  "args": {
+   "model_id": "seedance",
+   "aspect_ratio": "9:16",
+   "text": "[Avatar] in a bathroom splashes after shave on his cheeks, looks at the camera and says in English: \"Fresh. Every single morning.\" Clear speech with lip sync.",
+   "idempotency_key": "thesis-exp1-G2634",
+   "products": [
+    {
+     "product_id": "01a1ee7d-10b8-70ae-8726-5dc9debaa0c9",
+     "image_asset_ids": [
+      "01a1ee7d-0354-723d-a797-43fb8b62ee79"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "150fb7bf-673f-493a-8968-b44135a42826"
+   ],
+   "duration_seconds": 5,
+   "resolution": "720p"
+  }
+ }
+]

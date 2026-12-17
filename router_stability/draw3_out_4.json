@@ -1,0 +1,13 @@
+[
+ {"id": "I40", "model": "gpt-image-25-sunburst", "reason": "Recreating a reference ad with the exact bottle shape and label needs precise fine-detail fidelity, and this model edits with ad and product references at low cost."},
+ {"id": "I14", "model": "gpt-image-25-sunburst", "reason": "A fully legible, exact label calls for the precision tier that is strongest on fine detail and text, and it is cheap."},
+ {"id": "I41", "model": "gpt-image-25-sunburst", "reason": "Recreating a reference composition with unchanged packaging and a legible label suits the precision reference-edit tier at low cost."},
+ {"id": "I33", "model": "gpt-image-25-sunburst", "reason": "Three exact German text strings plus the product hero need top text fidelity, which this precision tier offers at a low price."},
+ {"id": "I28", "model": "nano-banana-2-1", "reason": "A simple lifestyle scene with one product reference and no text is handled well by this sharp, cheap, fast model with wide aspect support."},
+ {"id": "V04", "model": "seedance", "reason": "It takes both a product reference and an avatar and renders native audio, which suits a short clip with clear lip-synced speech."},
+ {"id": "I20", "model": "gpt-image-2", "reason": "It is an identity-preserving generator, which matters because the face must match the avatar while the product is also held."},
+ {"id": "I34", "model": "gpt-image-25-sunburst", "reason": "Exact headline and small-line text on a candle product ad needs the precision text tier, which is also the cheapest option."},
+ {"id": "I46", "model": "gpt-image-2", "reason": "The only requirement is a face that matches the avatar, which this identity-preserving model handles best."},
+ {"id": "I24", "model": "gpt-image-2", "reason": "A full-body shot where the man's face must match the avatar and the product spray appears calls for the identity-preserving generator."},
+ {"id": "V01", "model": "gemini-omni-flash-12", "reason": "A simple atmospheric push-in on a candle with no people or dialogue is done well by this cheap 1080p model."}
+]

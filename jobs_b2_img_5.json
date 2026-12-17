@@ -1,0 +1,138 @@
+[
+ {
+  "code": "G1929",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "16:9",
+   "text": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+   "idempotency_key": "thesis-exp2-G1929"
+  }
+ },
+ {
+  "code": "G4424",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana",
+   "aspect_ratio": "9:16",
+   "text": "Typographic title card: cream background, large dark green text exactly: \"5 Tipps für frische Wäsche\", below it smaller exactly: \"Tipp 1: Weniger ist mehr\". Nothing else.",
+   "idempotency_key": "thesis-exp2-G4424"
+  }
+ },
+ {
+  "code": "G1145",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "Wide shot of an Italian courtyard with laundry lines between old houses, warm afternoon light, free sky area at the top. No people, no product, no text.",
+   "idempotency_key": "thesis-exp2-G1145"
+  }
+ },
+ {
+  "code": "G6205",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo holding the fabric softener bottle with both hands in a laundry room, looking at the camera. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6205",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G6640",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "16:9",
+   "text": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6640",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6192",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "9:16",
+   "text": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp2-G6192"
+  }
+ },
+ {
+  "code": "G2881",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2881",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2414",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-2",
+   "aspect_ratio": "1:1",
+   "text": "The woman from the avatar photo holding the fabric softener bottle with both hands in a laundry room, looking at the camera. Her face must match the avatar. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2414",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ],
+   "avatar_ids": [
+    "1b9505cb-3e60-4c5d-832e-cf6c356efc07"
+   ]
+  }
+ },
+ {
+  "code": "G1297",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G1297",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ }
+]

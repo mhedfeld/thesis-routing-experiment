@@ -1,0 +1,126 @@
+[
+ {
+  "id": "I15",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "4:3",
+  "duration_seconds": null,
+  "request": "Both products side by side on a white shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+  "attached": [
+   "2 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle); Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)"
+  ]
+ },
+ {
+  "id": "I18",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The diffuser seen from a three-quarter angle on a wooden tray, packaging design unchanged, label legible. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ },
+ {
+  "id": "I39",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The three products side by side on a bathroom shelf, labels facing the camera, each exactly as in its photo. No text overlay.",
+  "attached": [
+   "3 product photo(s): Proraso After Shave Lotion Gruen 400 ml; Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser); Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I01",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The spray bottle standing on a sunlit marble kitchen counter next to fresh lemons, clean and bright. No text overlay.",
+  "attached": [
+   "1 product photo(s): Chanteclair Sgrassatore Universale Limone 600 ml (degreaser spray bottle)"
+  ]
+ },
+ {
+  "id": "I12",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"DER DUFT, DER BLEIBT\". Small line at the bottom exactly: \"Erhältlich bei Mondo Casa\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I03",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The reed diffuser on a wooden console table in a calm hallway, soft daylight, minimal decor. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ },
+ {
+  "id": "I46",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "9:16",
+  "duration_seconds": null,
+  "request": "Portrait of the woman from the avatar photo in a bright bathroom, smiling at the camera, a towel over her shoulder. Her face must match the avatar. No product, no text overlay.",
+  "attached": [
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I36",
+  "medium": "image",
+  "source": "recreate",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "Recreate the layout of the reference ad with my product instead of theirs. Bold headline in capitals exactly: \"FRISCH RASIERT. GUT GEKÜHLT.\" Small line at the bottom exactly: \"Jetzt bei Mondo Casa\". No other brand names.",
+  "attached": [
+   "1 product photo(s): Proraso After Shave Lotion Gruen 400 ml",
+   "a competitor's image ad as layout/scene reference"
+  ]
+ },
+ {
+  "id": "I48",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The woman from the avatar photo hanging white laundry on a balcony, the detergent bottle on a small table beside her. Her face must match the avatar. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Fluessigwaschmittel Classico 1.595 l (laundry detergent bottle)",
+   "avatar photo of a person: Adaora (woman)"
+  ]
+ },
+ {
+  "id": "I32",
+  "medium": "image",
+  "source": "flow",
+  "aspect_ratio": "1:1",
+  "duration_seconds": null,
+  "request": "The candle burning on a windowsill at dusk, rain on the window glass, warm glow. No text overlay.",
+  "attached": [
+   "1 product photo(s): Felce Azzurra Duftkerze Classica 120 g (scented candle in glass)"
+  ]
+ },
+ {
+  "id": "I28",
+  "medium": "image",
+  "source": "playground",
+  "aspect_ratio": "16:9",
+  "duration_seconds": null,
+  "request": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+  "attached": [
+   "1 product photo(s): Tesori d'Oriente Raumdiffusor Hammam 200 ml (reed diffuser)"
+  ]
+ }
+]

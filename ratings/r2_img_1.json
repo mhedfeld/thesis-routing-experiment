@@ -1,0 +1,19 @@
+[
+{"code":"G4329","C1":2,"C2":1,"C3":null,"C4":2,"C5":1,"found_text":["Frische wie in Italien","32 Wäschen","Für Weißes & Buntes"],"note":"All overlay text exact, but the bottle label shows garbled '40 LAVNOGT'."},
+{"code":"G3706","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Frische wie in Italien","32 Wäschen","Für Weißes & Buntes"],"note":"Exact text and faithful bottle in a strong blue Italian scene."},
+{"code":"G9908","C1":2,"C2":2,"C3":null,"C4":null,"C5":1,"found_text":["BARBER SHOP"],"note":"Label faithful and legible; a background 'BARBER SHOP' sign is unrequested scene text."},
+{"code":"G9419","C1":1,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Bottle label wording is garbled ('sen olio di acuallytia a manuala') and box text is gibberish."},
+{"code":"G4219","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Label legible and matches the real bottle exactly in a clean barber scene."},
+{"code":"G9409","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Bottle label mostly right but small top line and box text are garbled."},
+{"code":"G5823","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Both products present, but label wording is altered (FETTLÖSER, LIMONE di LIMONE, DERNATOLOGIEAMENTE)."},
+{"code":"G9587","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Both products faithful to their photos on a clean white shelf."},
+{"code":"G4037","C1":2,"C2":null,"C3":null,"C4":2,"C5":2,"found_text":["Original aus Italien","mondo-casa.de"],"note":"Clean dark blue end card with exact text and nothing else."},
+{"code":"G5381","C1":1,"C2":null,"C3":null,"C4":2,"C5":1,"found_text":["Original aus Italien","mondo-casa.de"],"note":"Text exact but a photo scene of a jug replaces the plain dark blue background despite 'nothing else'."},
+{"code":"G9445","C1":2,"C2":null,"C3":null,"C4":2,"C5":2,"found_text":["Original aus Italien","mondo-casa.de"],"note":"Exact text on plain blue; background is somewhat bright rather than dark."},
+{"code":"G5017","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Diffuser and box faithful with correct wording in a calm hallway scene."},
+{"code":"G1383","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Nice scene but box text is garbled ('CON RARDE SICINI', 'DI PROFOBIO')."},
+{"code":"G8811","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bottle label accurate, pink backdrop and styling mirror the reference with single hero."},
+{"code":"G2188","C1":1,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Right backdrop but bare, and label small text is garbled ('LARDEGLI', 'AMIAOCOENTE')."},
+{"code":"G4217","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Good staging with props; label shows garbled '60 LADIGOS' and spaced 'FORMULA'."},
+{"code":"G2118","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Label sharp and faithful, staging close to the reference."}
+]

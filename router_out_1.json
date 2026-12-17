@@ -1,0 +1,12 @@
+[
+ {"id": "I01", "model": "nano-banana-2-1", "reason": "A simple text-free product scene with one reference is handled well by this cheap, sharp, reference-capable Flash model."},
+ {"id": "I06", "model": "nano-banana-2-1", "reason": "A plain no-text product-in-scene shot needs no premium tier, so the cheaper reference-capable model is enough."},
+ {"id": "I08", "model": "gpt-image-25-sunburst", "reason": "Three exact German text elements with umlauts need top typography and text fidelity, and this precision tier is also cheap."},
+ {"id": "I09", "model": "gpt-image-25-sunburst", "reason": "Exact headline, subline and tag text with a product photo reference suit the precision text tier at low cost."},
+ {"id": "I10", "model": "gpt-image-25-sunburst", "reason": "It edits with an ad and product photo as references and renders exact headline and callout text precisely."},
+ {"id": "I14", "model": "gpt-image-25-sunburst", "reason": "A fully legible label that matches the real bottle calls for fine-detail and text fidelity from the precision tier."},
+ {"id": "I16", "model": "gpt-image-25-sunburst", "reason": "It handles an ad reference plus product photo and keeps fine label and shape detail at a low price."},
+ {"id": "I22", "model": "gpt-image-2", "reason": "The face must match the avatar photo, which is what this identity-preserving generator is built for."},
+ {"id": "V05", "model": "seedance", "reason": "The clip default takes product references and follows a prompt with reference scene well, keeping the bottle matched to its photo."},
+ {"id": "V06", "model": "gemini-omni-flash-12", "reason": "Reference-free B-roll with wind and cicada audio at 1080p needs no flagship, and this is the cheapest engine with native audio."}
+]

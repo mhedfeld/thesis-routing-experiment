@@ -1,0 +1,13 @@
+[
+ {"id": "I35", "model": "gpt-image-25-sunburst", "reason": "Exact German headline and three callout labels need top text precision, and it takes the ad and product as references at low cost."},
+ {"id": "I16", "model": "gpt-image-25-sunburst", "reason": "Fine-detail fidelity to the bottle with a reference ad for staging, no text involved, at a low price."},
+ {"id": "I47", "model": "gpt-image-2", "reason": "Identity-preserving generator is the best fit for matching the avatar's face while holding the product."},
+ {"id": "I01", "model": "nano-banana-2-1", "reason": "Simple product scene with one reference and no text, handled well by this cheap, sharp Flash-tier model."},
+ {"id": "I25", "model": "nano-banana-2-1", "reason": "Simple lifestyle scene with no text and one product reference, so the cheaper fast model is sufficient."},
+ {"id": "I32", "model": "nano-banana-2-1", "reason": "Atmospheric single-product scene without text, which this inexpensive model handles well."},
+ {"id": "I45", "model": "gpt-image-2", "reason": "The avatar's face must match, and this is the identity-preserving model."},
+ {"id": "I27", "model": "nano-banana-2-1", "reason": "Straightforward product-in-scene image with no text, so the cheap sharp model is enough."},
+ {"id": "I36", "model": "gpt-image-25-sunburst", "reason": "Exact capitalised headline with umlaut and small footer line require strong typography, and it works from ad and product references cheaply."},
+ {"id": "I12", "model": "gpt-image-25-sunburst", "reason": "Exact headline and footer text in a recreated layout call for the precision text tier with reference support."},
+ {"id": "V03", "model": "seedance", "reason": "Needs an avatar and product reference with clear German speech and lip sync, which the default Seedance engine supports reliably."}
+]

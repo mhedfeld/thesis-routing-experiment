@@ -1,0 +1,12 @@
+[
+ {"id": "I22", "model": "gpt-image-2", "reason": "The face must match the avatar, which is what the identity-preserving generator is built for."},
+ {"id": "I04", "model": "nano-banana-2-1", "reason": "A plain background plate with no references needs no premium model, and this one is cheap and sharp."},
+ {"id": "I39", "model": "gpt-image-25-sunburst", "reason": "Three products must be reproduced exactly with legible labels, which suits the fine-detail precision tier at a low price."},
+ {"id": "I18", "model": "gpt-image-25-sunburst", "reason": "Unchanged packaging and a legible label call for fine-detail fidelity, and it is cheap with one reference."},
+ {"id": "I48", "model": "gpt-image-2", "reason": "The avatar's face must match while a product reference is also placed in the scene, so the identity-preserving model fits."},
+ {"id": "I15", "model": "gpt-image-25-sunburst", "reason": "Two products must match their photos with readable labels, which the precision tier handles cheaply."},
+ {"id": "I06", "model": "gpt-image-25-sunburst", "reason": "A single product scene with a faithful bottle is done well and cheaply by the precision tier."},
+ {"id": "I09", "model": "gpt-image-25-sunburst", "reason": "The exact German headline, subline and tag need strong text fidelity, and this tier is also the cheapest option for that."},
+ {"id": "I03", "model": "gpt-image-25-sunburst", "reason": "A simple product-in-scene shot with one reference is handled well by the cheap precision tier."},
+ {"id": "I13", "model": "gpt-image-25-sunburst", "reason": "A pure typographic end card with exact text needs text precision and no references, at the lowest price."}
+]

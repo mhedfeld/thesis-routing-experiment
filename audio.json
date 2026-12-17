@@ -1,0 +1,37 @@
+{
+ "G6340": {
+  "has_audio": true,
+  "mean_volume_db": -19.4,
+  "duration": 5.041667
+ },
+ "G2965": {
+  "has_audio": true,
+  "mean_volume_db": -31.5,
+  "duration": 5.041667
+ },
+ "G1924": {
+  "has_audio": true,
+  "mean_volume_db": -37.8,
+  "duration": 5.034667
+ },
+ "G2878": {
+  "has_audio": true,
+  "mean_volume_db": -36.8,
+  "duration": 5.041667
+ },
+ "G6837": {
+  "has_audio": true,
+  "mean_volume_db": -38.6,
+  "duration": 5.041667
+ },
+ "G8761": {
+  "has_audio": true,
+  "mean_volume_db": -33.6,
+  "duration": 5.034667
+ },
+ "G8673": {
+  "has_audio": true,
+  "mean_volume_db": -20.1,
+  "duration": 5.041667
+ }
+}

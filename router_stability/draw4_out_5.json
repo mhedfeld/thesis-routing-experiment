@@ -1,0 +1,12 @@
+[
+ {"id": "I24", "model": "gpt-image-2", "reason": "Identity-preserving generation keeps the avatar's face while placing the product in a full-body scene."},
+ {"id": "I09", "model": "gpt-image-25-sunburst", "reason": "Exact German headline, subline and tag need precise text rendering, and this model is cheap with one reference."},
+ {"id": "I20", "model": "gpt-image-2", "reason": "The avatar's face must match, which this identity-preserving model handles best."},
+ {"id": "V01", "model": "gemini-omni-flash-12", "reason": "A simple candle push-in with a product reference is handled well by this low-cost engine."},
+ {"id": "I04", "model": "nano-banana-2-1", "reason": "A reference-free background plate needs no special fidelity, so the cheap sharp Flash model is enough."},
+ {"id": "I14", "model": "gpt-image-25-sunburst", "reason": "The label must stay legible and exact, which this fine-detail and text tier does at low cost."},
+ {"id": "I02", "model": "nano-banana-2-1", "reason": "A mood scene with one product reference is done well and cheaply by this model."},
+ {"id": "I22", "model": "gpt-image-2", "reason": "The woman's face must match the avatar while the candle is included, which suits the identity-preserving model."},
+ {"id": "I06", "model": "gpt-image-25-sunburst", "reason": "A product-in-scene shot with no text keeps the bottle faithful, and this model is the cheapest option with a reference."},
+ {"id": "V06", "model": "gemini-omni-flash-12", "reason": "Simple b-roll with natural wind and cicada audio is covered by this cheap engine with native audio."}
+]

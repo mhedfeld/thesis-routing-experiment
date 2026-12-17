@@ -1,0 +1,13 @@
+[
+ {"id": "I14", "model": "M02", "reason": "Exact legible label needs the precision tier with fine detail and text fidelity, and it takes the product photo as a cheap reference."},
+ {"id": "V06", "model": "M04", "reason": "Simple B-roll with ambient audio and no references, so the cheapest 1080p native-audio engine is enough."},
+ {"id": "I06", "model": "M11", "reason": "Plain product-in-scene shot with no text, so the cheap fast reference-taking model suffices."},
+ {"id": "I19", "model": "M02", "reason": "Recreating a reference ad with an unchanged legible label suits the precision tier that edits with an ad and product photo as references."},
+ {"id": "I11", "model": "M02", "reason": "Exact German headline and pill text from a reference ad layout needs the precision tier's text fidelity and ad-plus-product reference editing."},
+ {"id": "I20", "model": "M09", "reason": "The face must match the avatar, which is what the identity-preserving generator is for."},
+ {"id": "I43", "model": "M09", "reason": "The face must match the avatar, which is what the identity-preserving generator is for."},
+ {"id": "I26", "model": "M11", "reason": "Simple clean product scene without text, handled well and cheaply by the fast sharper Flash-speed model."},
+ {"id": "I25", "model": "M11", "reason": "Simple product-in-scene shot without text, handled well and cheaply by the fast sharper Flash-speed model."},
+ {"id": "I16", "model": "M02", "reason": "Keeping the bottle shape, colours and label exact while recreating a reference ad suits the precision tier with ad and product references."},
+ {"id": "V03", "model": "M04", "reason": "Takes avatar and product as references with native audio for German speech, at the lowest price per second."}
+]

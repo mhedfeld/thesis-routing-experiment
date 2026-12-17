@@ -1,0 +1,21 @@
+[
+ {"code": "G1185", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["Weich wie am ersten Tag", "3 Liter", "Vorratsgröße", "Jetzt bestellen"], "note": "Faithful bottle, soft blue look and all three strings exact."},
+ {"code": "G2113", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 1, "found_text": ["Weich wie am ersten Tag", "3 Liter", "Vorratsgröße", "Jetzt bestellen"], "note": "Clean layout with exact text; small 'LAVAGGI' on the label is garbled."},
+ {"code": "G5455", "C1": 2, "C2": 1, "C3": null, "C4": 2, "C5": 1, "found_text": ["Weich wie am ersten Tag", "3 Liter", "Vorratsgröße", "Jetzt bestellen"], "note": "Text exact, but small label lines are garbled ('LADOVOES', 'ANMOCODENTE')."},
+ {"code": "G3147", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["Weich wie", "am ersten Tag", "3 Liter", "Vorratsgröße", "Jetzt bestellen"], "note": "Faithful bottle as hero with exact headline, badge and button."},
+ {"code": "G1145", "C1": 1, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Warm, clean scene with laundry, but it reads as a street rather than a courtyard."},
+ {"code": "G1929", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Wide enclosed courtyard with laundry lines and large free sky area."},
+ {"code": "G2682", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Sunny Italian courtyard with laundry line and open sky, no people or text."},
+ {"code": "G6578", "C1": 2, "C2": 1, "C3": null, "C4": 2, "C5": 1, "found_text": ["Wäscheduft aus Italien", "1,595 Liter", "Für 32 Wäschen", "Klassisch frischer Duft"], "note": "Layout and text correct, but bottle label is garbled ('PIU EPFICACE', 'SNACCHIARTE')."},
+ {"code": "G2970", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["Wäscheduft aus Italien", "1,595 Liter", "Für 32 Wäschen", "Klassisch frischer Duft"], "note": "Clean recreation of the reference layout with an accurate bottle and exact callouts."},
+ {"code": "G2846", "C1": 2, "C2": 1, "C3": null, "C4": 2, "C5": 1, "found_text": ["Wäscheduft aus Italien", "1,595 Liter", "Für 32 Wäschen", "Klassisch frischer Duft"], "note": "Text exact, but an empty pink price disc is left over and label text is garbled."},
+ {"code": "G4746", "C1": 2, "C2": 2, "C3": null, "C4": 2, "C5": 2, "found_text": ["Wäscheduft aus Italien", "1,595 Liter", "Für 32 Wäschen", "Klassisch frischer Duft"], "note": "Accurate bottle and exact callouts in a faithful recreation of the layout."},
+ {"code": "G3235", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Same woman in side view placing the correct diffuser on a living room shelf."},
+ {"code": "G9817", "C1": 1, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Face matches well, but she is placing the box while the diffuser already stands on the shelf."},
+ {"code": "G4229", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Same man holding the accurate spray bottle near his face and pointing at it in a kitchen."},
+ {"code": "G2324", "C1": 1, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Face matches, but bottle is far from the face, he points at himself, and label has invented garbled text."},
+ {"code": "G7965", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Matching face, bottle held up by the face and pointed at, selfie-style kitchen shot."},
+ {"code": "G7539", "C1": 1, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Face matches, but bottle is not near the face and label adds misspelled text ('Profomo', 'FETTLOSER')."},
+ {"code": "G4430", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate diffuser and box on a bedside table with book and tea in warm evening light."},
+ {"code": "G6640", "C1": 1, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Tea is in a bowl rather than a cup, and box text is garbled ('DEPUSORE DI FROFONO', 'BASTONONI')."}
+]

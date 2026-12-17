@@ -1,0 +1,13 @@
+[
+ {"id": "I33", "model": "gpt-image-25-sunburst", "reason": "Three exact German text elements plus a product reference need precise text rendering, and this is the cheapest model with that strength."},
+ {"id": "I12", "model": "gpt-image-25-sunburst", "reason": "Exact headline and footer text with product and ad references suits the precision edit tier at low cost."},
+ {"id": "I40", "model": "nano-banana-2-1", "reason": "No text is needed, so a cheap reference-capable model can recreate the staging and keep the bottle faithful."},
+ {"id": "I01", "model": "nano-banana-2-1", "reason": "A simple bright product scene with no text is handled well by the cheap, sharp Flash tier."},
+ {"id": "I29", "model": "nano-banana", "reason": "An empty background plate with no references or text is easy, so the cheapest capable model is enough."},
+ {"id": "I14", "model": "gpt-image-25-sunburst", "reason": "A fully legible, exact label needs extra fidelity on fine detail and text, which this tier offers cheaply."},
+ {"id": "I34", "model": "gpt-image-25-sunburst", "reason": "Exact headline and small line with a product reference call for precise typography at the lowest cost."},
+ {"id": "I45", "model": "gpt-image-2", "reason": "The face must match the avatar, and this identity-preserving generator suits that while also taking the product reference."},
+ {"id": "I22", "model": "gpt-image-2", "reason": "Identity preservation of the avatar's face is required, which this identity-preserving model is built for."},
+ {"id": "I32", "model": "nano-banana-2-1", "reason": "An atmospheric candle scene with no text works well on the cheap, sharp Flash tier with a product reference."},
+ {"id": "I37", "model": "gpt-image-25-sunburst", "reason": "A purely typographic card with exact text needs strong text fidelity, and this is the cheapest model for it."}
+]

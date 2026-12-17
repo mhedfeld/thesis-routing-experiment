@@ -1,0 +1,13 @@
+[
+ {"id": "I38", "model": "gpt-image-25-sunburst", "reason": "Exact legible label on a product close-up needs the fine-detail and text fidelity of this cheap precision tier."},
+ {"id": "I23", "model": "gpt-image-2", "reason": "Identity-preserving generation keeps the avatar's face while including the product reference."},
+ {"id": "I02", "model": "nano-banana-2-1", "reason": "A simple atmospheric scene with a product reference does not need a premium tier, and this is cheap and sharp."},
+ {"id": "I17", "model": "gpt-image-25-sunburst", "reason": "It edits with an ad and product photos as references and keeps the product exact at low cost."},
+ {"id": "V02", "model": "seedance", "reason": "The clip default takes product references and keeps the bottle consistent with good motion."},
+ {"id": "I43", "model": "gpt-image-2", "reason": "Identity-preserving generator best matches the avatar's face while holding the product."},
+ {"id": "I19", "model": "gpt-image-25-sunburst", "reason": "Recreating a composition with an unchanged legible label suits this reference-editing, detail-faithful model."},
+ {"id": "I26", "model": "nano-banana-2-1", "reason": "A clean product-in-scene shot with no text is handled well by this cheap sharp Flash model."},
+ {"id": "I29", "model": "nano-banana", "reason": "A plain background plate with no product or text is easily done by the cheapest model."},
+ {"id": "I10", "model": "gpt-image-25-sunburst", "reason": "Exact headline and callout text plus ad and product references fit this precision text-capable model."},
+ {"id": "I08", "model": "gpt-image-25-sunburst", "reason": "Several exact text elements around a large product need strong typography at a low price."}
+]

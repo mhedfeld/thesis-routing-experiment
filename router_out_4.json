@@ -1,0 +1,14 @@
+[
+{"id":"I29","model":"nano-banana-2-1","reason":"A simple empty bathroom background plate needs no text or references, so the cheap, sharp 24-credit model is enough."},
+{"id":"I31","model":"nano-banana-2-1","reason":"A single product photo placed in a kitchen scene with no text is handled well by the cheap reference-capable Flash model."},
+{"id":"I38","model":"gpt-image-25-sunburst","reason":"The label must be exactly legible and faithful to the real bottle, which suits the precision-fidelity tier that is also cheap at 9 credits plus 5 for the reference."},
+{"id":"I27","model":"nano-banana-2-1","reason":"A lifestyle scene with one product reference and no text is done well by the inexpensive Flash model."},
+{"id":"I35","model":"gpt-image-25-sunburst","reason":"Recreating a layout with exact German headline and callouts using an ad plus a product photo as references is what this precise text-and-edit tier is built for, and it is cheap."},
+{"id":"I37","model":"gpt-image-25-sunburst","reason":"A pure typographic card with exact German text needs top text fidelity, and this tier is the cheapest strong option with no references."},
+{"id":"I32","model":"nano-banana-2-1","reason":"An atmospheric candle scene with one reference and no text is handled well by the cheap Flash model."},
+{"id":"I33","model":"gpt-image-25-sunburst","reason":"The ad has three exact text elements and the bottle must stay the hero, which fits the precision text tier at low cost."},
+{"id":"I47","model":"gpt-image-2","reason":"Preserving the avatar's face while holding a product is the identity-preserving strength of GPT Image 2, with an extra reference for the product."},
+{"id":"I44","model":"gpt-image-2","reason":"The face must match the avatar in a selfie-style still with a product, which calls for the identity-preserving generator."},
+{"id":"I26","model":"nano-banana-2-1","reason":"A clean product-on-sink scene with no text is done well by the cheap reference-capable Flash model."},
+{"id":"I46","model":"gpt-image-2","reason":"A portrait whose face must match the avatar needs the identity-preserving generator, and no product reference keeps the cost at base price."}
+]

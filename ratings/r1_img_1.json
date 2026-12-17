@@ -1,0 +1,18 @@
+[
+ {"code": "G4219", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Bottle and label reproduced accurately and legibly on a convincing barber counter."},
+ {"code": "G9409", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Strong scene with box, but small label text is garbled (e.g. 'mentelo', nonsense tagline)."},
+ {"code": "G9908", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate, fully legible label in a clean barber setting; background sign is scene text."},
+ {"code": "G9419", "C1": 1, "C2": 1, "C3": null, "C4": null, "C5": 0, "found_text": [], "note": "Label visibly misspelled ('DOPORARBA', gibberish ingredient lines), failing the exact-label requirement."},
+ {"code": "G1880", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Matches the avatar and brief well with an accurate detergent bottle."},
+ {"code": "G1426", "C1": 2, "C2": 1, "C3": 2, "C4": null, "C5": 1, "found_text": [], "note": "Good likeness and scene, but bottle label text is garbled ('Profume mconbiddiohs')."},
+ {"code": "G8639", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean flat lay with all requested elements and a clear empty centre."},
+ {"code": "G9188", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Elements present, but an odd translucent disc sits in the centre space."},
+ {"code": "G6258", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Well-composed flat lay with an open centre and all requested props."},
+ {"code": "G5381", "C1": 1, "C2": null, "C3": null, "C4": 2, "C5": 1, "found_text": ["Original aus Italien", "mondo-casa.de"], "note": "Text correct, but it is a photo scene with a banner instead of a plain typographic card."},
+ {"code": "G4037", "C1": 2, "C2": null, "C3": null, "C4": 2, "C5": 2, "found_text": ["Original aus Italien", "mondo-casa.de"], "note": "Exactly the requested end card with correct text on dark blue."},
+ {"code": "G9445", "C1": 2, "C2": null, "C3": null, "C4": 2, "C5": 2, "found_text": ["Original aus Italien", "mondo-casa.de"], "note": "Clean end card with correct text and hierarchy on blue."},
+ {"code": "G7596", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Nice utility scene; small label errors ('DAL 1933', 'DERTIATOLOGISAMEGTE')."},
+ {"code": "G3480", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Good scene, but label lettering slips ('PIL EFFICACE', 'ATIONE', garbled bottom line)."},
+ {"code": "G1497", "C1": 2, "C2": 1, "C3": 1, "C4": null, "C5": 2, "found_text": [], "note": "Pleasant scene, but the unbranded candle and doubtful face likeness weaken fidelity."},
+ {"code": "G3481", "C1": 2, "C2": 2, "C3": 2, "C4": null, "C5": 2, "found_text": [], "note": "Clear likeness of the avatar with the accurate branded candle box and lit candle."}
+]

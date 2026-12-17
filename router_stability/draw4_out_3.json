@@ -1,0 +1,13 @@
+[
+ {"id": "I37", "model": "gpt-image-25-sunburst", "reason": "Pure exact-text title card with no references, where the cheap precision tier excels at text."},
+ {"id": "I18", "model": "gpt-image-25-sunburst", "reason": "Fine label and packaging fidelity from one product photo at a low price."},
+ {"id": "I27", "model": "gpt-image-25-sunburst", "reason": "Single product reference in a simple scene, and the precision tier keeps the bottle faithful at low cost."},
+ {"id": "I01", "model": "gpt-image-25-sunburst", "reason": "Simple product scene with one reference; cheapest model with strong detail fidelity."},
+ {"id": "V02", "model": "seedance", "reason": "Caite's clip default takes product references and should keep the bottle consistent through the hand motion."},
+ {"id": "I42", "model": "gpt-image-25-sunburst", "reason": "Exact bottle shape and legible label call for the fine-detail precision tier."},
+ {"id": "I31", "model": "gpt-image-25-sunburst", "reason": "Straightforward product-in-scene shot where the cheap precision tier does the job well."},
+ {"id": "I41", "model": "gpt-image-25-sunburst", "reason": "Built for edits using an ad and product photos as references, with legible label detail."},
+ {"id": "I19", "model": "gpt-image-25-sunburst", "reason": "Recreate with a reference ad and product photo, which this tier is designed for, at low cost."},
+ {"id": "I12", "model": "gpt-image-25-sunburst", "reason": "Reference-ad recreation with exact headline and footer text suits the precision text tier."},
+ {"id": "I48", "model": "gpt-image-2", "reason": "The identity-preserving generator best keeps the avatar's face matching while including the product."}
+]

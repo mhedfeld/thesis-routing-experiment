@@ -1,0 +1,12 @@
+[
+ {"id": "I07", "model": "gpt-image-25-sunburst", "reason": "Exact German headline and button text plus a product reference need the precision text tier, which is also cheap."},
+ {"id": "I15", "model": "gpt-image-25-sunburst", "reason": "Two products must match their photos exactly with fine label detail, and this tier is precise and low-cost with references."},
+ {"id": "I17", "model": "gpt-image-25-sunburst", "reason": "It is described as editing with an ad and product photos as references, matching the recreate task with an exact product."},
+ {"id": "I20", "model": "gpt-image-2", "reason": "The face must match the avatar, and this is the identity-preserving generator and avoids the stricter content policy on people."},
+ {"id": "I23", "model": "gpt-image-2", "reason": "The man's face must match the avatar while the detergent bottle is included, which suits the identity-preserving generator."},
+ {"id": "I24", "model": "gpt-image-2", "reason": "A full-body shot with a matching avatar face and product reference suits the identity-preserving generator."},
+ {"id": "V01", "model": "gemini-omni-flash-12", "reason": "A simple atmospheric candle shot with no people or dialogue is done well by the cheapest engine."},
+ {"id": "V02", "model": "seedance", "reason": "A hand interacting with a product that must stay exact needs solid product-reference handling, which the clip default provides."},
+ {"id": "V03", "model": "seedance", "reason": "It takes avatars and product references and renders native audio for lip-synced German speech at a mid price."},
+ {"id": "V04", "model": "seedance", "reason": "It takes an avatar and product reference with native audio for lip-synced English speech at a mid price."}
+]

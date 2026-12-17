@@ -1,0 +1,16 @@
+[
+{"code":"G1501","C1":2,"C2":2,"C3":2,"C4":null,"C5":2,"found_text":[],"note":"Woman matches avatar, laundry and bottle on balcony table as asked, clean."},
+{"code":"G1337","C1":2,"C2":1,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Scene correct but label has misspelled print (ANCHE A PREDDO) and garbled small text."},
+{"code":"G2961","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bottle and label closely match photo in the requested garden scene."},
+{"code":"G2927","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Faithful bottle in a sunny garden with laundry line, no text overlay."},
+{"code":"G6083","C1":2,"C2":1,"C3":null,"C4":2,"C5":2,"found_text":["Fett weg. Zitrone da.","Jetzt entdecken"],"note":"Both strings exact, but bottle label is garbled (SGRIA SSATORE, FIILOSSER) and sticker misspelled."},
+{"code":"G7522","C1":2,"C2":1,"C3":null,"C4":2,"C5":1,"found_text":["Fett weg. Zitrone da.","Jetzt entdecken >","RIMUOVE IL GRASSO OSTINATO","MULTI SUPERFICI","FRESCO PROFUMO DI LIMONE"],"note":"Requested text exact, but three unrequested Italian callouts added and the sticker is garbled."},
+{"code":"G9316","C1":2,"C2":1,"C3":null,"C4":2,"C5":2,"found_text":["Fett weg. Zitrone da.","Jetzt entdecken"],"note":"Clean layout with exact text, but label has garbled print and an extra PRIFUMO LIMONE block."},
+{"code":"G4350","C1":2,"C2":2,"C3":null,"C4":2,"C5":1,"found_text":["Fett weg. Zitrone da.","Jetzt entdecken >","RIMUOVE IL GRASSO PIÙ OSTINATO","PER TUTTE LE SUPERFICI","FRESCO PROFUMO DI LIMONE"],"note":"Product very close to photo and text exact, but unrequested callout text added."},
+{"code":"G8876","C1":2,"C2":2,"C3":null,"C4":2,"C5":2,"found_text":["Dein Zuhause, ein Hammam","200 ml Duftöl","Mit Duftstäbchen","Original aus Italien"],"note":"Layout recreated with correct product and all four strings exact, no competitor traces."},
+{"code":"G1026","C1":2,"C2":1,"C3":null,"C4":2,"C5":0,"found_text":["Dein Zuhause, ein Hammam","200 ml Duftöl","Mit Duftstäbchen","Original aus Italien","SAVE 25%"],"note":"Leftover SAVE 25% badge from the reference ad and pill overlapping the box make it unusable; box print also misspelled."},
+{"code":"G6605","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Diffuser and box faithful, calm hallway console scene, no overlay."},
+{"code":"G6837","C1":2,"C2":1,"C3":null,"C4":null,"C5":1,"found_text":[],"note":"Kitchen spray scene works, but label is garbled (CHANTECLEAC) and bottle shape shifts between frames."},
+{"code":"G2081","C1":2,"C2":2,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Bottle, trigger and label match photo on plain pale yellow."},
+{"code":"G9098","C1":1,"C2":1,"C3":null,"C4":null,"C5":2,"found_text":[],"note":"Label redesigned with added lemon sticker and extra wording instead of matching the photo."}
+]

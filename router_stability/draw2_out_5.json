@@ -1,0 +1,12 @@
+[
+ {"id": "I41", "model": "gpt-image-25-sunburst", "reason": "It edits with a reference ad and a product photo, keeps fine label detail, and is cheap."},
+ {"id": "I08", "model": "gpt-image-25-sunburst", "reason": "Exact German headline, badge and small line need precise text rendering, and it is the cheapest model with product reference."},
+ {"id": "V05", "model": "seedance", "reason": "It takes product references so the bottle can match its photo, and it renders native audio for the kitchen sound."},
+ {"id": "I18", "model": "gpt-image-25-sunburst", "reason": "Unchanged packaging and a legible label call for fine-detail fidelity from a product photo at low cost."},
+ {"id": "I13", "model": "gpt-image-25-sunburst", "reason": "A pure typography end card with exact text suits its text precision and it is the cheapest."},
+ {"id": "I20", "model": "gpt-image-2", "reason": "Its identity-preserving generation keeps the avatar's face matching while holding the product."},
+ {"id": "I16", "model": "gpt-image-25-sunburst", "reason": "It recreates a reference ad with the product photo and keeps bottle shape and label exact, cheaply."},
+ {"id": "I04", "model": "nano-banana-2-1", "reason": "A simple reference-free background plate needs no text or identity work, so a fast cheap Flash model is enough."},
+ {"id": "I36", "model": "gpt-image-25-sunburst", "reason": "Exact German capitals with an umlaut plus a reference ad layout and product photo suit its text and edit strengths."},
+ {"id": "I27", "model": "gpt-image-25-sunburst", "reason": "It keeps the product photo's label detail in a new scene at low cost."}
+]

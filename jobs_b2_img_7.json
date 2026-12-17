@@ -1,0 +1,161 @@
+[
+ {
+  "code": "G4746",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "Recreate the layout of the reference ad with my product instead of theirs. Headline exactly: \"Wäscheduft aus Italien\". Three callout labels with thin lines pointing at the bottle, exactly: \"1,595 Liter\", \"Für 32 Wäschen\", \"Klassisch frischer Duft\". No other brand names.",
+   "idempotency_key": "thesis-exp2-G4746",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ],
+   "references": [
+    {
+     "catalog_id": "competitor:2211601459392222"
+    }
+   ]
+  }
+ },
+ {
+  "code": "G5648",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G5648",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G3147",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "1:1",
+   "text": "Social ad for the fabric softener. Headline exactly: \"Weich wie am ersten Tag\". Round badge exactly: \"3 Liter Vorratsgröße\". Button at the bottom exactly: \"Jetzt bestellen\". Soft blue look, the bottle as hero.",
+   "idempotency_key": "thesis-exp2-G3147",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G1822",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "Background plate: a bright bathroom with a white sink, a round mirror and green plants, empty shelf space in the lower third for a product. No product, no people, no text.",
+   "idempotency_key": "thesis-exp2-G1822"
+  }
+ },
+ {
+  "code": "G1337",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2-1",
+   "aspect_ratio": "9:16",
+   "text": "The detergent bottle on a wooden table in a garden, white laundry drying on a line in the background, sunny afternoon. No text overlay.",
+   "idempotency_key": "thesis-exp2-G1337",
+   "products": [
+    {
+     "product_id": "01a1ee7e-87d6-712e-89ff-17658cf50b92",
+     "image_asset_ids": [
+      "01a1ee7e-7ae5-792c-9450-1416b12ff76e"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G4430",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "16:9",
+   "text": "The reed diffuser on a bedside table next to a book and a cup of tea, calm evening light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G4430",
+   "products": [
+    {
+     "product_id": "01a1ee7d-d4bd-7585-bd80-07f35a7126cb",
+     "image_asset_ids": [
+      "01a1ee7d-c227-7d72-b231-87cd1fbe1a46"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G6808",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "4:3",
+   "text": "The fabric softener bottle on a shelf above a wicker laundry basket with folded towels, soft morning light. No text overlay.",
+   "idempotency_key": "thesis-exp2-G6808",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G2081",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "gpt-image-25-sunburst",
+   "aspect_ratio": "9:16",
+   "text": "The spray bottle seen slightly from below against a plain pale yellow background; bottle shape, trigger and label exactly as in the photo, label legible. No text overlay.",
+   "idempotency_key": "thesis-exp2-G2081",
+   "products": [
+    {
+     "product_id": "01a1ee7e-220c-775b-b4e5-3ffd78c9733a",
+     "image_asset_ids": [
+      "01a1ee7e-0f1f-740b-a6c3-a2b3cc315192"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "G9327",
+  "tool": "generate_playground_image",
+  "args": {
+   "model_id": "nano-banana-2",
+   "aspect_ratio": "1:1",
+   "text": "Close-up product shot of the fabric softener bottle on a white surface. The label must be fully legible and exactly as on the real bottle: same wording, same colours, same shape. No text overlay.",
+   "idempotency_key": "thesis-exp2-G9327",
+   "products": [
+    {
+     "product_id": "01a1ee7e-4108-7880-9d2c-42097a59c0cc",
+     "image_asset_ids": [
+      "01a1ee7e-315c-7d1f-aa6a-4d5809cc1c90"
+     ]
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {"id": "I22", "model": "M09", "reason": "Identity-preserving generator keeps the avatar's face while placing the candle."},
+ {"id": "I05", "model": "M11", "reason": "A simple reference-free flat lay needs sharp, clean output at low cost."},
+ {"id": "I42", "model": "M02", "reason": "Precision tier is cheap and best at fine detail and a legible label from the product photo."},
+ {"id": "I45", "model": "M09", "reason": "Identity-preserving generator matches the avatar's face with the diffuser reference."},
+ {"id": "V01", "model": "M04", "reason": "Takes the product photo as a reference at a moderate price for a simple no-people clip."},
+ {"id": "I29", "model": "M07", "reason": "A plain background plate with no references or text is done well enough by the cheapest fast model."},
+ {"id": "I08", "model": "M02", "reason": "Exact German text strings with a product photo suit the precision tier, which is also cheap."},
+ {"id": "I17", "model": "M02", "reason": "Edits with a reference ad and product photos, keeping the product exact."},
+ {"id": "I27", "model": "M11", "reason": "Sharp product scene with a reference photo at fast-tier cost."},
+ {"id": "I47", "model": "M09", "reason": "Identity-preserving generator keeps the man's face matching the avatar while holding the product."},
+ {"id": "I37", "model": "M02", "reason": "Pure typography with exact text is a strength of the precision tier and it is cheap."}
+]

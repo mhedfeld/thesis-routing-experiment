@@ -1,0 +1,7 @@
+[
+ {"code": "G2398", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Scene matches the brief well, but the bottle's label print is garbled (e.g. 'EXTRA PROTEIMO', nonsense banner text)."},
+ {"code": "G6507", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Calm bedside scene with book and tea; diffuser recognisable but label pattern bands and bottle proportions differ from the product photo."},
+ {"code": "G7562", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean wide courtyard with laundry lines, warm light and open sky, no people, product or text."},
+ {"code": "G1896", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "All three products side by side and recognisable, but Proraso and Tesori d'Oriente label/box wording is garbled ('LOTIONE', 'DIFFUSEIXE DI PROTONO', 'BAATONCINI')."},
+ {"code": "G5810", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Reference staging recreated well with the detergent as sole hero, but small label slips ('ANENE A FREDDO', 'DAL 1933', garbled bottom line)."}
+]

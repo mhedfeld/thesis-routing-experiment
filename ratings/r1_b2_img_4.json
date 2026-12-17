@@ -1,0 +1,19 @@
+[
+ {"code": "G4442", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Scene matches, but cap and trigger tip turned red and label gained garbled lines like 'SUPER SCLENTIR' and 'LIMONE di LIMONE'."},
+ {"code": "G6753", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Good sink scene with the right yellow trigger, but the label has an added yellow panel with garbled text 'SUPER GCINISINI'."},
+ {"code": "G2591", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Composition and pink set match the reference, but box text is garbled ('DIEPUSONE DI PROFOMO')."},
+ {"code": "G1150", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Faithful box and bottle centred on a reference-style pink set, with no competitor items."},
+ {"code": "G9327", "C1": 1, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Close to the real bottle, but small label text is garbled ('LANAGGI', 'ANINOCCICIENTE'), which breaks the exact-label request."},
+ {"code": "G2881", "C1": 1, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Shape and colours are right, but small label text is garbled ('LAKAGSI', 'AMMORBIOENTE')."},
+ {"code": "G2017", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean, legible label, but the subline reads 'AMMORBIDENTE SOFFICE' instead of 'SOFTENER'."},
+ {"code": "G1297", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean, legible label, but the subline reads 'AMMORBIDENTE CONCENTRATO' instead of 'SOFTENER'."},
+ {"code": "G9447", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Strong rainy-dusk scene, but the candle jar has an invented label without the Felce Azzurra branding."},
+ {"code": "G1590", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Faithful box plus a branded lit candle on a rainy windowsill with a warm glow."},
+ {"code": "G6192", "C1": 1, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Bright bathroom with a round mirror and plants, but the sink fills most of the lower third, leaving little empty shelf space."},
+ {"code": "G2882", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Clean plate with a round mirror, plants, a sink and an empty white shelf in the lower third."},
+ {"code": "G1822", "C1": 2, "C2": null, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Bright bathroom with an empty wooden counter in the foreground's lower third, ready for a product."},
+ {"code": "G9600", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate bottle on a shelf above a wicker basket of towels in soft light."},
+ {"code": "G5648", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Scene fits, but label text is garbled ('SOI NIDNAILA', 'FIU SORICENTRATA', 'PROFUKO')."},
+ {"code": "G5686", "C1": 2, "C2": 2, "C3": null, "C4": null, "C5": 2, "found_text": [], "note": "Accurate bottle in a bright shelf scene above a wicker towel basket."},
+ {"code": "G6808", "C1": 2, "C2": 1, "C3": null, "C4": null, "C5": 1, "found_text": [], "note": "Nice scene, but label text is garbled ('PIU CEACERTRATA', a misshaped 'NUOVO')."}
+]
